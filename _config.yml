@@ -1,8 +1,9 @@
 title: 2nd SAFARI Conference 2026
 description: "Former SAFARI researchers and guests from academia and industry share their latest research. December 14–15, 2026, ETH Zürich."
-baseurl: ""
-# Host of the public site (no path: the deploy workflow supplies the baseurl).
-# Used for social-media preview links; update once the final address is known.
+# The site is served from https://tristanrobitaille.github.io/safari-conference-dec-2026/,
+# so every link to the site's own files (CSS, images) needs this path in front.
+# If the site moves (e.g. to a path on events.safari.ethz.ch), update both lines.
+baseurl: "/safari-conference-dec-2026"
 url: "https://tristanrobitaille.github.io"
 
 # Theme settings

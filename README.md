@@ -33,7 +33,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Then open http://localhost:4000. GitHub's build uses Ruby 3.1. With Ruby 3.2 or newer, the pinned `github-pages` gem may fail to build locally (for example, `undefined method 'tainted?'`), so use Ruby 3.1 for local previews.
+Then open http://localhost:4000/safari-conference-dec-2026/ (the path comes from `baseurl` in [_config.yml](_config.yml)). GitHub's build uses Ruby 3.1. With Ruby 3.2 or newer, the pinned `github-pages` gem may fail to build locally (for example, `undefined method 'tainted?'`), so use Ruby 3.1 for local previews.
 
 ## Publishing
 
@@ -42,7 +42,7 @@ Every push to `main` runs [.github/workflows/jekyll.yml](.github/workflows/jekyl
 1. **Settings → Pages → Build and deployment → Source:** choose **GitHub Actions**.
 2. On a fork, open the **Actions** tab and enable workflows (forks start with them disabled).
 
-The site is then served at `https://<owner>.github.io/<repo>/`. To serve it from a path on `events.safari.ethz.ch` (as the earlier SAFARI event sites are), whoever administers that server must point the new path at the GitHub Pages site. Then update `url` in [_config.yml](_config.yml).
+The site is then served at `https://<owner>.github.io/<repo>/`. To serve it from a path on `events.safari.ethz.ch` (as the earlier SAFARI event sites are), whoever administers that server must point the new path at the GitHub Pages site. Then update `baseurl` and `url` in [_config.yml](_config.yml). If `baseurl` doesn't match the path the site is served from, the page loses its styling and images.
 
 **Do not commit planning files.** Spreadsheets are git-ignored and excluded from the Jekyll build (see `exclude` in [_config.yml](_config.yml)), because they contain private speaker information.
 
