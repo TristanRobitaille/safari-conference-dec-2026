@@ -1,0 +1,195 @@
+# Speakers shown in the "Speakers" section of index.md. Keep the file alphabetical by
+# last name; speakers with talk details are listed first on the page, followed by
+# those marked `coming_soon: true`.
+#
+# To add a speaker, copy an entry and fill in:
+#   name         Full name as the speaker wants it shown
+#   affiliation  Current institution / company
+#   website      Personal or institutional page (optional; the name links to it)
+#   photo        File name of a square photo in assets/images/speakers/ (~360x360 JPEG;
+#                optional, initials are shown without one)
+#   title        Talk title
+#   abstract     Talk abstract (Markdown; leave a blank line between paragraphs)
+#   bio          Short bio (Markdown)
+#   coming_soon  true while the speaker hasn't sent details yet: shows a
+#                "Details coming soon" badge. When their details arrive, replace the
+#                placeholder title/abstract/bio and delete this line.
+#   keynote      true for a keynote speaker: shows a "Keynote" badge and lists them first.
+#
+# The agenda (_data/schedule.yml) refers to speakers by `name`, so if you rename a
+# speaker here, update the name there too.
+
+# TODO: planning sheet only says "Rahul"; confirm this is Rahul Bera.
+- name: Rahul Bera
+  affiliation: Huawei Research Zurich
+  website: https://rbera.com
+  photo: rahul-bera.jpg
+  coming_soon: true
+  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
+  abstract: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  bio: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+- name: Irem Boybat
+  affiliation: IBM Research Europe – Zurich
+  website: https://research.ibm.com/people/irem-boybat-kara
+  photo: irem-boybat.jpg
+  coming_soon: true
+  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
+  abstract: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  bio: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+- name: Christina Giannoula
+  affiliation: Max Planck Institute for Software Systems (MPI-SWS)
+  website: https://cgiannoula.github.io
+  photo: christina-giannoula.jpg
+  coming_soon: true
+  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
+  abstract: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  bio: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+- name: Juan Gómez Luna
+  affiliation: NVIDIA
+  website: https://scholar.google.com/citations?user=UXlFLY0AAAAJ
+  photo: juan-gomez-luna.jpg
+  coming_soon: true
+  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
+  abstract: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  bio: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+# TODO: confirm current affiliation/title (Rivos was acquired by Meta in 2025).
+- name: Jawad Haj-Yahya
+  affiliation: Meta
+  website: https://scholar.google.com/citations?user=Pv1CVcIAAAAJ
+  photo: jawad-haj-yahya.jpg
+  coming_soon: true
+  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
+  abstract: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  bio: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+# TODO: sources differ between "Intel" and "Intel Labs"; confirm with the speaker.
+- name: Nastaran Hajinazar
+  affiliation: Intel
+  website: https://scholar.google.com/citations?user=KxPZMbIAAAAJ
+  photo: nastaran-hajinazar.jpg
+  coming_soon: true
+  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
+  abstract: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  bio: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+- name: Lana Josipović
+  affiliation: ETH Zürich
+  website: https://sites.google.com/view/lanajosipovic
+  photo: lana-josipovic.jpg
+  coming_soon: true
+  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
+  abstract: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  bio: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+- name: Yu (Lenny) Liang
+  affiliation: Inria Paris
+  website: https://yulennyliang.github.io
+  photo: yu-lenny-liang.jpg
+  title: "Rethinking the I/O Stack: Fast I/O Completion and User-Space Caching"
+  abstract: |
+    Modern storage devices offer low latency and high bandwidth, yet applications often cannot fully benefit from these capabilities because of software overhead in the I/O stack. This talk examines this problem through two complementary I/O paths: direct I/O and buffered I/O. I will first present UnICom (FAST 2026), which improves direct I/O completion efficiency under mixed compute- and I/O-intensive workloads, delivering consistently high I/O performance across different levels of CPU utilization. I will then turn to buffered I/O, where caching changes both the source of overhead and the opportunities for optimization. Our HotStorage 2026 study reveals that small buffered I/O requests are prevalent in database and mobile workloads, and that software overhead accounts for a particularly large fraction of their latency. It also examines the limitations of existing user-space caches and explores how to retain the benefits of the kernel page cache with lower access overhead. Together, these works motivate a broader reconsideration of how the I/O stack handles both storage access and cached data.
+  bio: |
+    Yu (Lenny) Liang is a tenured Research Scientist at Inria Paris. Before joining Inria in 2025, she was a Senior Researcher and Lecturer at ETH Zurich, working with the SAFARI Research Group. She received her Ph.D. from City University of Hong Kong in 2021. Her research interests include operating systems, memory management, storage systems, and hardware-software co-design.
+
+- name: Haiyu Mao
+  affiliation: King's College London
+  website: https://hybol1993.github.io
+  photo: haiyu-mao.jpg
+  title: "Doing Less, Achieving More: Efficient AI Systems from Clinical Reasoning to Robotic Action"
+  abstract: |
+    Emerging AI applications, from clinical decision-making to robotic control, increasingly rely on complex reasoning and computationally intensive models. However, more computation does not always lead to better outcomes. By understanding application-specific characteristics, we can identify unnecessary work and develop more efficient AI systems without compromising task quality.
+
+    In this talk, I will present two research projects that explore this principle from different perspectives. First, I will introduce a multi-agent framework for medical diagnosis that combines domain-specialised reasoning with global exploration. By enabling agents to focus on relevant clinical information while maintaining a comprehensive view of the patient, the framework improves diagnostic accuracy while significantly reducing token consumption. Second, I will discuss how vision-language-action (VLA) models exhibit substantial computational similarities across successive action-generation steps. By exploiting these similarities through fine-grained computation reuse and processing-in-memory (PIM), we can reduce redundant computation and data movement to accelerate robotic action generation while preserving task performance.
+
+    Together, these two projects demonstrate how understanding what computation is truly necessary can enable more efficient AI systems, highlighting opportunities for application-aware optimisation and algorithm–architecture co-design.
+  bio: |
+    Haiyu Mao is an Assistant Professor in the Department of Engineering at King's College London. Her research focuses on high-performance and energy-efficient computing systems and architecture, with particular interests in processing-in-memory, memory and storage systems, algorithm–architecture co-design, and acceleration of AI and health-related applications. Before joining King's College London, she was a Postdoctoral Researcher in the SAFARI Research Group at ETH Zurich, working with Prof. Onur Mutlu. She received her Ph.D. from Tsinghua University, advised by Prof. Jiwu Shu.
+
+- name: Geraldo F. Oliveira
+  affiliation: Huawei Research Zurich
+  website: https://geraldofojunior.github.io
+  photo: geraldo-oliveira.jpg
+  title: "Breaking the Capacity Wall: Serving Trillion-Parameter LLMs from High-Bandwidth Flash"
+  abstract: |
+    Today's largest AI language models no longer fit in the memory of the chips that run them. Mixture-of-experts (MoE) models (such as DeepSeek-V3 and Kimi K2) have hundreds of billions to a trillion parameters. That is far more than the high-bandwidth memory (HBM) next to a single GPU can hold. Deploying such models, thus, requires splitting each one across many GPUs, which raises cost and slows down inference because the GPUs must constantly exchange data with each other. High-bandwidth flash (HBF) offers a way past this capacity wall. It places stacks of flash memory right next to the GPU, providing many times the capacity of HBM at comparable bandwidth. Unfortunately, flash is slow to access and wears out with use. As a result, using flash in place of HBM leads to low inference performance and a short device lifetime. In this talk, I present two works that make HBF practical for LLM inference. First, FLINT is an HBF controller that hides the long access latency of flash. FLINT reads data from many flash dies in parallel and performs flash maintenance operations without stalling inference. Second, PACER targets MoE models, which divide each layer into many small sub-networks, called experts, and select only a few of them for each token at runtime. Because the selected experts are known only right before they are needed, PACER predicts them in advance and prefetches them from HBF into HBM. To do so efficiently, PACER uses only the HBM capacity and bandwidth that inference leaves idle, and it limits prefetching to preserve flash lifetime. Together, FLINT and PACER serve trillion-parameter models within an interactive latency target on several times fewer GPUs than a system with HBM alone. I conclude with open challenges for flash-based memory in AI systems.
+  bio: |
+    Geraldo F. Oliveira is a Senior Researcher at Huawei Research Zurich. He received his PhD in Computer Science from ETH Zurich in 2025, where he worked with Prof. Onur Mutlu in the SAFARI Research Group. His research focuses on memory-centric computer architectures, processing-in-memory, and memory systems for large language model inference, spanning near-DRAM compute, hybrid-bonded DRAM, and high-bandwidth flash. He received his MSc in Computer Science from the Federal University of Rio Grande do Sul (UFRGS) and his BSc in Computer Science from the Federal University of Viçosa (UFV), Brazil.
+
+- name: Alexandra Sandulescu
+  affiliation: Google
+  website: https://scholar.google.com/citations?user=Gyx0sUsAAAAJ
+  photo: alexandra-sandulescu.jpg
+  coming_soon: true
+  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
+  abstract: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  bio: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+- name: Bertil Schmidt
+  affiliation: Johannes Gutenberg University Mainz
+  website: https://www.hpc.informatik.uni-mainz.de/people/bertil-schmidt/
+  photo: bertil-schmidt.jpg
+  title: "Hardware-Software Co-Design for GPU-Accelerated Life Sciences: Overcoming Memory and Throughput Bottlenecks"
+  abstract: |
+    As biological data grows exponentially, the life sciences are rapidly shifting from model-driven to data-driven paradigms. Meeting the resulting demand for massive computational throughput requires leveraging parallel accelerators and heterogeneous computing architectures. Meanwhile, rapid advances in hardware specialization, data structures, and algorithm design continue to redefine performance boundaries. Groundbreaking tools such as AlphaFold and Foldseek have revolutionized 3D protein structure prediction and search, yet their severe computational and memory demands make hardware acceleration essential for practical deployment. While modern accelerator systems offer transformative potential, they also expose fundamental architectural challenges: managing explosive omics data growth, minimizing costly data movement across memory hierarchies, improving energy efficiency, and achieving tight hardware-software co-design to maximize end-to-end throughput. In this talk, I will focus on modern GPU architectures and examine how massively parallel algorithms and data structures can be co-designed with the underlying hardware to accelerate core workloads in bioinformatics and the life sciences. Through concrete examples, I will illustrate how accelerator-aware algorithmic design, memory hierarchy optimization, and architectural innovation can collectively overcome memory and compute bottlenecks to unlock scalable, sustainable computational workflows.
+  bio: |
+    Bertil Schmidt is a tenured Full Professor of High-Performance Computing (HPC) at Johannes Gutenberg University (JGU) Mainz and an Adjunct Professor at the Singapore Institute of Technology (SIT), having previously served on the faculty at Nanyang Technological University (NTU). His research group develops massively parallel algorithms and software tools for analyzing large-scale bioinformatics datasets across diverse platforms, including GPUs, FPGAs, and leadership-class supercomputers. Recognized for his pioneering work in GPU computing, he is a recipient of an inaugural CUDA Academic Partnership award, a CUDA Professor Partnership, three IEEE Best Paper Awards (IEEE ASAP 2009, IEEE ASAP 2015, and IEEE HiPC 2020), and ongoing industry support from NVIDIA and AMD. Through an active collaboration with Shandong University, his team has created parallel life science methods capable of scaling across tens of thousands of nodes on top-ranked supercomputers, including the #1-ranked LineShine system. In addition to authoring the upper-level textbook *Parallel Programming: Concepts and Practice*, he serves as an Associate Editor for both the Journal of Parallel and Distributed Computing (JPDC) and the Journal of Computational Science (JoCS).
+
+# Keynote speaker (planning sheet: "KEYNOTE talk").
+- name: Per Stenström
+  affiliation: Chalmers University of Technology
+  website: https://www.chalmers.se/en/persons/pers/
+  photo: per-stenstrom.jpg
+  keynote: true
+  title: "Using Compression to Improve Efficiency of Hybrid Memory Systems"
+  abstract: |
+    Memory systems today are heterogeneous to offer higher capacity and bandwidth at a reasonable cost. For example, a hybrid memory system can use HBM as a near-memory tier and DRAM as a far memory tier. While HBM offers high bandwidth it does so at high cost. DRAM, on the other hand, offers large capacity at a reasonable cost. A two-tier HBM/DRAM system can offer high bandwidth, large capacity and low cost.
+
+    In this talk, I will present a number of techniques we have explored recently to improve the efficiency of hybrid memory systems. One of them is HMCOMP that uses compression technology to expand the capacity of near memory (e.g. HBM). The freed-up space is used as a cache to expand the capacity to get room for more far-memory blocks that can enjoy higher bandwidth.
+
+    Next, I will present COMPAT, a novel compression framework that enables support for fine-grain compression units and object-level data structures in conventional cache hierarchies. We show how it can lead to higher compression levels that can translate into more memory capacity and higher performance.
+
+    Finally, if there is time, I will present CrossFetch, a technique that for the first time allows prefetching to cross page boundaries in a robust and secure manner. This helps hybrid memory systems to hide the latency of far-memory accesses.
+  bio: |
+    Per Stenström is Professor in Computer Architecture at Chalmers University of Technology since 1995. He has authored or co-authored three textbooks and about 200 publications and twenty patents. He has been program chairman of the IEEE/ACM Symposium on Computer Architecture, the IEEE High-Performance Computer Architecture Symposium, and the IEEE Parallel and Distributed Processing Symposium and acts as Senior Associate Editor of ACM TACO and Associate Editor of Springer Nature. He is a Fellow of the ACM and the IEEE and a member of Academia Europaea and the Royal Swedish Academy of Engineering Sciences.
+
+- name: Nima TaheriNejad
+  affiliation: Heidelberg University
+  website: https://eclectx.org/
+  photo: nima-taherinejad.jpg
+  coming_soon: true
+  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
+  abstract: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  bio: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+# TODO: no photo found yet (initials are shown); add one to assets/images/speakers/.
+- name: Osman Unsal
+  affiliation: Barcelona Supercomputing Center
+  website: https://www.bsc.es/unsal-uder-osman-sabri
+  coming_soon: true
+  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
+  abstract: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  bio: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.

@@ -1,0 +1,28 @@
+{%- comment -%}
+  One speaker card. Expects `speaker` (an entry from _data/speakers.yml).
+  Without a photo, the speaker's initials are shown instead.
+{%- endcomment -%}
+{%- assign name_parts = speaker.name | split: " " -%}
+<div class="speaker-item{% if speaker.coming_soon %} speaker-coming-soon{% endif %}{% if speaker.keynote %} speaker-keynote{% endif %}" id="speaker-{{ speaker.name | slugify: 'latin' }}" tabindex="0">
+  <div class="speaker-photo">
+    {%- if speaker.photo %}
+    <img src="{{ '/assets/images/speakers/' | append: speaker.photo | relative_url }}" alt="{{ speaker.name }}" loading="lazy">
+    {%- else %}
+    <div class="speaker-initials" aria-hidden="true">{{ name_parts.first | slice: 0 }}{% if name_parts.size > 1 %}{{ name_parts.last | slice: 0 }}{% endif %}</div>
+    {%- endif %}
+  </div>
+  <div class="speaker-info">
+    <h4>{% if speaker.website %}<a href="{{ speaker.website }}" target="_blank" rel="noopener">{{ speaker.name }}</a>{% else %}{{ speaker.name }}{% endif %}{% if speaker.keynote %} <span class="speaker-badge speaker-badge-keynote">Keynote</span>{% endif %}{% if speaker.coming_soon %} <span class="speaker-badge">Details coming soon</span>{% endif %}</h4>
+    <div class="speaker-affiliation">{{ speaker.affiliation }}</div>
+    <div class="speaker-talk-title">{{ speaker.title }}</div>
+    <div class="speaker-hint">Hover for abstract &amp; bio</div>
+    <div class="speaker-details">
+      <div class="speaker-details-inner">
+        <div class="speaker-abstract-label">Abstract</div>
+        <div class="speaker-abstract">{{ speaker.abstract | markdownify }}</div>
+        <div class="speaker-bio-label">Bio</div>
+        <div class="speaker-bio">{{ speaker.bio | markdownify }}</div>
+      </div>
+    </div>
+  </div>
+</div>

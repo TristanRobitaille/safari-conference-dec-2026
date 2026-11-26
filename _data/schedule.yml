@@ -1,0 +1,89 @@
+# Agenda shown in the "Agenda" section of index.md (markup: _includes/agenda.html).
+#
+# DRAFT (26 Nov 2026), not yet agreed with Onur. 35-minute talk slots as in 2025;
+# the keynote gets 1 hour. Day 1 is an afternoon programme (lunch is catered on
+# Dec 15 only); Day 2 is a full day.
+# Speaker availability (planning sheet and replies):
+#   - Per Stenström: keynote, 1 hour
+#   - Haiyu Mao: prefers Dec 14 afternoon     - Irem Boybat: prefers Dec 14
+#   - Bertil Schmidt: arrives Mon ~noon, leaves Tue early afternoon
+#   - Yu (Lenny) Liang: any time Dec 14; must leave by 15:00 on Dec 15
+#   - Geraldo F. Oliveira: any time on either day
+#   - Christina Giannoula: travelling Dec 14, talk on Dec 15
+#   - Nastaran Hajinazar: "Dec 14 only" (read like Christina's row: not on Dec 14)
+#
+# Each item has a `time` (start, "HH:MM") and either:
+#   speaker: <name>       a talk; must match a `name` in _data/speakers.yml exactly.
+#                         Affiliation and title come from there ("Title to be announced"
+#                         while the speaker is `coming_soon`). Add `type: keynote` for
+#                         a keynote.
+#   type: break | event | social, with a `label`
+# A row's end time is the next row's start time; give the last timed row of a day an
+# explicit `end`. Rows with a non-clock time (e.g. "Evening") show no end time.
+
+- day: Day 1
+  date: Monday, December 14
+  room: HG F 26.1
+  items:
+    - time: "13:30"
+      type: event
+      label: Welcome and opening remarks
+    - time: "13:45"
+      type: keynote
+      speaker: Per Stenström
+    - time: "14:45"
+      speaker: Yu (Lenny) Liang
+    - time: "15:20"
+      speaker: Haiyu Mao
+    - time: "15:55"
+      type: break
+      label: Break
+    - time: "16:25"
+      speaker: Irem Boybat
+    - time: "17:00"
+      speaker: Bertil Schmidt
+      end: "17:35"
+    - time: Evening
+      type: social
+      label: Speakers' dinner (by invitation)
+
+- day: Day 2
+  date: Tuesday, December 15
+  room: HG F 26.3
+  items:
+    - time: "09:00"
+      speaker: Christina Giannoula
+    - time: "09:35"
+      speaker: Nastaran Hajinazar
+    - time: "10:10"
+      speaker: Lana Josipović
+    - time: "10:45"
+      type: break
+      label: Coffee break
+    - time: "11:15"
+      speaker: Juan Gómez Luna
+    - time: "11:50"
+      speaker: Rahul Bera
+    - time: "12:25"
+      type: break
+      label: Lunch
+    - time: "13:45"
+      speaker: Geraldo F. Oliveira
+    - time: "14:20"
+      speaker: Alexandra Sandulescu
+    - time: "14:55"
+      speaker: Jawad Haj-Yahya
+    - time: "15:30"
+      type: break
+      label: Coffee break
+    - time: "16:00"
+      speaker: Nima TaheriNejad
+    - time: "16:35"
+      speaker: Osman Unsal
+    - time: "17:10"
+      type: event
+      label: Closing remarks
+      end: "17:25"
+    - time: Evening
+      type: social
+      label: Speakers' dinner (by invitation)

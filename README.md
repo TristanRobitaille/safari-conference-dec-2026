@@ -1,32 +1,50 @@
-# Ramulator & DRAM Bender Tutorial @ MICRO 2026
+# 2nd SAFARI Conference 2026
 
-Official website for the **Ramulator & DRAM Bender Tutorial: Cutting-Edge Infrastructures for Real and Future Memory System Evaluation**, a prospective tutorial to be held in conjunction with [MICRO 2026](https://www.microarch.org/micro59/) — the 59th IEEE/ACM International Symposium on Microarchitecture — in Athens, Greece.
+Website for the **2nd SAFARI Conference**, a two-day workshop where former SAFARI researchers and guests from academia and industry share their latest research.
 
-## 🗓️ Important Dates
+- **Dates:** December 14–15, 2026
+- **Venue:** ETH Zürich, Main Building (HG): room HG F 26.1 on Dec 14, room HG F 26.3 on Dec 15
+- **Previous edition:** [1st SAFARI Conference 2025](https://events.safari.ethz.ch/SafariConference25/)
 
-- **Conference Dates:** October 31 – November 4, 2026
-- **Tutorial Date:** October 31, 2026 (Tentative)
+The site is a single Jekyll page ([index.md](index.md)), styled by [assets/css/style.scss](assets/css/style.scss) and the layout in [_layouts/default.html](_layouts/default.html). It reuses the layout of the Ramulator & DRAM Bender Tutorial @ MICRO 2026 site, restyled with SAFARI branding:
+- the SAFARI logo ([assets/images/safari-logo.png](assets/images/safari-logo.png)) and favicon;
+- SAFARI orange `#dc5f0b` and grey `#756d6a`, taken from the logo;
+- Roboto, the font of safari.ethz.ch.
 
-## 📋 About the Tutorial
+The colours are CSS variables at the top of [style.scss](assets/css/style.scss). Orange text uses slightly darker shades so it stays readable on white.
 
-DRAM is predominantly used to build the main memory systems of modern computing devices. To improve performance, reliability, and security, it is critical to conduct both system-level simulation studies and experimental characterization of cutting-edge DRAM chips.
+## Adding a speaker
 
-This tutorial+workshop will introduce simulation-based DRAM research together with experimental DRAM characterization using real DRAM chips. Participants will gain practical experience with two widely used infrastructures in industry and academia:
+1. Add an entry to [_data/speakers.yml](_data/speakers.yml) (the file header lists the fields). Speakers appear in the order of that file.
+2. Add a square photo (about 360×360 JPEG) to [assets/images/speakers/](assets/images/speakers/) and put its file name in the entry's `photo` field. Without a photo, the card shows the speaker's initials.
+3. Confirmed speakers who haven't sent details yet carry `coming_soon: true` and placeholder (lorem ipsum) text. When their details arrive, replace the placeholder text and delete that line.
+4. A keynote speaker gets `keynote: true`, which adds a "Keynote" badge.
 
-- **Ramulator**: A cycle-accurate and extensible main memory simulator
-- **DRAM Bender**: An FPGA-based DRAM testing infrastructure
+Keynote speakers are listed first, then speakers with details, then the "coming soon" ones. The card markup is in [_includes/speaker-card.html](_includes/speaker-card.html). The talk title is always visible; the abstract and bio expand on hover (and are always shown on phones and tablets).
 
-## 👥 Organizers
+## Editing the agenda
 
-- F. Nisa Bostanci (ETH Zürich)
-- Ataberk Olgun (ETH Zürich)
-- Haocong Luo (ETH Zürich)
-- Ismail Emir Yuksel (ETH Zürich)
-- Professor Onur Mutlu (ETH Zürich)
+The agenda is in [_data/schedule.yml](_data/schedule.yml); the file header explains the format. Each talk names a speaker exactly as in `speakers.yml`, and the agenda takes the affiliation and talk title from there. Until a speaker's details arrive, the agenda shows "Title to be announced". To move a talk, swap the `speaker` lines; the times stay where they are. In the agenda, each speaker's name links to their card.
 
-## 📧 Contact
+## Previewing locally
 
-For questions about the tutorial, please contact: [nisa.bostanci@safari.ethz.ch](mailto:nisa.bostanci@safari.ethz.ch)
+```sh
+bundle install
+bundle exec jekyll serve
+```
+
+Then open http://localhost:4000. GitHub's build uses Ruby 3.1. With Ruby 3.2 or newer, the pinned `github-pages` gem may fail to build locally (for example, `undefined method 'tainted?'`), so use Ruby 3.1 for local previews.
+
+## Publishing
+
+Every push to `main` runs [.github/workflows/jekyll.yml](.github/workflows/jekyll.yml), which builds the site and deploys it to GitHub Pages. One-time setup on GitHub:
+
+1. **Settings → Pages → Build and deployment → Source:** choose **GitHub Actions**.
+2. On a fork, open the **Actions** tab and enable workflows (forks start with them disabled).
+
+The site is then served at `https://<owner>.github.io/<repo>/`. To serve it from a path on `events.safari.ethz.ch` (as the earlier SAFARI event sites are), whoever administers that server must point the new path at the GitHub Pages site. Then update `url` in [_config.yml](_config.yml).
+
+**Do not commit planning files.** Spreadsheets are git-ignored and excluded from the Jekyll build (see `exclude` in [_config.yml](_config.yml)), because they contain private speaker information.
 
 ---
 

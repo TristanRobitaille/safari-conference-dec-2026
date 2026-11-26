@@ -1,0 +1,42 @@
+{%- comment -%}
+  The agenda, one block per day, built from _data/schedule.yml.
+  Talks look up the speaker in _data/speakers.yml by name, so the affiliation and
+  title shown here always match the speaker cards. Speaker names link to their card.
+{%- endcomment -%}
+<div class="schedule-section">
+{%- for day in site.data.schedule %}
+  <div class="session-block">
+    <div class="session-header">{{ day.day }} &nbsp;·&nbsp; {{ day.date }} &nbsp;·&nbsp; <span class="nowrap">{{ day.room }}</span></div>
+    <table class="schedule-table">
+      <thead><tr><th>Time</th><th>Speaker</th><th>Talk</th></tr></thead>
+      <tbody>
+      {%- for item in day.items %}
+        {%- assign next_item = day.items[forloop.index] -%}
+        {%- assign end_time = item.end -%}
+        {%- if end_time == nil and next_item and next_item.time contains ":" -%}{%- assign end_time = next_item.time -%}{%- endif -%}
+        {%- capture time_html -%}{{ item.time }}{% if end_time and item.time contains ":" %}<span class="time-end">–{{ end_time }}</span>{% endif %}{%- endcapture -%}
+        {%- if item.speaker %}
+          {%- assign sp = site.data.speakers | where: "name", item.speaker | first %}
+        <tr class="schedule-talk{% if item.type == 'keynote' %} schedule-keynote{% endif %}">
+          <td class="time-cell">{{ time_html }}</td>
+          <td class="speaker-cell">
+            {%- if sp %}<a href="#speaker-{{ sp.name | slugify: 'latin' }}">{{ sp.name }}</a><span class="schedule-affiliation">{{ sp.affiliation }}</span>
+            {%- else %}{{ item.speaker }}{% endif -%}
+          </td>
+          <td class="title-cell">
+            {%- if item.type == 'keynote' %}<span class="schedule-keynote-label">Keynote</span>{% endif -%}
+            {%- if sp and sp.coming_soon != true %}{{ sp.title }}{% else %}<span class="title-tba">Title to be announced</span>{% endif -%}
+          </td>
+        </tr>
+        {%- else %}
+        <tr class="schedule-row-{{ item.type | default: 'event' }}">
+          <td class="time-cell">{{ time_html }}</td>
+          <td class="schedule-label" colspan="2">{{ item.label }}</td>
+        </tr>
+        {%- endif %}
+      {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+{%- endfor %}
+</div>

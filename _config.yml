@@ -1,7 +1,9 @@
-title: Ramulator+DRAM Bender Tutorial @ MICRO 2026
-description: Cutting-Edge Infrastructures for Real and Future Memory System Evaluation @ MICRO 2026
+title: 2nd SAFARI Conference 2026
+description: "Former SAFARI researchers and guests from academia and industry share their latest research. December 14–15, 2026, ETH Zürich."
 baseurl: ""
-url: "https://olgunataberk.github.io/rndb-micro26"
+# Host of the public site (no path: the deploy workflow supplies the baseurl).
+# Used for social-media preview links; update once the final address is known.
+url: "https://tristanrobitaille.github.io"
 
 # Theme settings
 # remote_theme: pages-themes/primer@v0.6.0
@@ -13,13 +15,17 @@ plugins:
 show_downloads: false
 google_analytics:
 
-# Tutorial details
-workshop:
-  title: "Ramulator+DRAM Bender Tutorial"
-  full_title: "Cutting-Edge Infrastructures for Real and Future Memory System Evaluation"
-  date: "October 31st, 2026 (Tentative)"
-  location: "Athens, Greece"
-  venue: "TBA (co-located with MICRO 2026)"
-  conference: "MICRO 2026"
-  conference_full: "59th IEEE/ACM International Symposium on Microarchitecture"
-  livestream: "TBD"
+# Files that must not be published with the site.
+# (Listing `exclude` replaces Jekyll's defaults, so those are repeated here.)
+exclude:
+  - "*.xlsx"
+  - "*.xls"
+  - "*.csv"
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/

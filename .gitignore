@@ -2,3 +2,7 @@ _site/
 .jekyll-cache/
 .jekyll-metadata
 .sass-cache/
+
+# Internal planning files (contain private speaker info) - never commit or publish
+*.xlsx
+*.xls

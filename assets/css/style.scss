@@ -1,22 +1,29 @@
 ---
 ---
 
-/* Ramulator + DRAM Bender Tutorial @ MICRO 2026 - Custom Styles */
-/* MICRO red theme with modern enhancements */
+/* 2nd SAFARI Conference 2026 - Custom Styles */
+/* SAFARI Research Group branding (see safari.ethz.ch and the SAFARI logo):
+   - SAFARI orange #dc5f0b (logo wordmark) and warm grey #756d6a (logo tagline)
+   - Roboto (the font of safari.ethz.ch), dark charcoal #353535 for the footer
+   Orange text uses darker shades so it stays readable on white (WCAG AA 4.5:1);
+   the pure logo orange is used for large text, borders and backgrounds. */
 
 :root {
-  --primary-color: #b01c2e;
-  --primary-light: #d1354d;
-  --primary-dark: #7e1626;
-  --accent-color: #e23b52;
-  --accent-light: #ef5f73;
+  --safari-orange: #dc5f0b;
+  --safari-grey: #756d6a;
+  --safari-charcoal: #353535;
+  --primary-color: #b34a06;   /* text-safe orange: headings, nav, links (5.4:1 on white) */
+  --primary-light: #dc5f0b;   /* logo orange */
+  --primary-dark: #8a3b05;
+  --accent-color: #c0510a;    /* accent text and rules (4.75:1 on white) */
+  --accent-light: #f0a167;
   --text-color: #2d2d2d;
-  --text-light: #555555;
-  --bg-light: #fdf5f6;
-  --bg-gradient: linear-gradient(135deg, #7e1626 0%, #b01c2e 50%, #d1354d 100%);
-  --card-shadow: 0 4px 15px rgba(176, 28, 46, 0.15);
+  --text-light: #756d6a;      /* logo grey (5:1 on white) */
+  --bg-light: #fdf6f1;
+  --bg-gradient: linear-gradient(135deg, #8a3b05 0%, #b34a06 45%, #dc5f0b 100%);
+  --card-shadow: 0 4px 15px rgba(220, 95, 11, 0.15);
   --border-radius: 12px;
-  --organizer-bg: #fbe9ec;
+  --organizer-bg: #fcede2;
 }
 
 /* Reset and Base Styles */
@@ -25,7 +32,7 @@
 }
 
 body {
-  font-family: 'Aptos Display', 'Aptos', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
   color: var(--text-color);
   line-height: 1.8;
   font-size: 1.1rem;
@@ -41,8 +48,8 @@ body {
   padding: 0.8rem 2rem;
   margin: 0 -2rem 2rem -2rem;
   z-index: 100;
-  border-bottom: 1px solid rgba(176, 28, 46, 0.1);
-  box-shadow: 0 2px 20px rgba(176, 28, 46, 0.08);
+  border-bottom: 1px solid rgba(220, 95, 11, 0.1);
+  box-shadow: 0 2px 20px rgba(220, 95, 11, 0.08);
   display: flex;
   align-items: center;
   justify-content: flex-start;
@@ -51,16 +58,32 @@ body {
 }
 
 .nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
   font-weight: 700;
   font-size: 1.1rem;
-  color: var(--primary-color) !important;
+  color: var(--safari-grey) !important;
   text-decoration: none !important;
   white-space: nowrap;
   flex-shrink: 0;
 }
 
-.nav-brand:hover {
-  color: var(--primary-light) !important;
+/* Official SAFARI logo (orange wordmark + grey tagline), as in the safari.ethz.ch header */
+.nav-logo {
+  display: block;
+  height: 40px;
+  width: auto;
+}
+
+.nav-brand-text {
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--accent-light);
+  line-height: 1.2;
+}
+
+.nav-brand:hover .nav-brand-text {
+  color: var(--primary-color);
 }
 
 .nav-links {
@@ -91,7 +114,7 @@ body {
   background: var(--primary-color);
   color: white !important;
   transform: translateY(-2px);
-  box-shadow: 0 4px 15px rgba(176, 28, 46, 0.3);
+  box-shadow: 0 4px 15px rgba(220, 95, 11, 0.3);
 }
 
 /* Legacy support */
@@ -104,9 +127,9 @@ body {
   padding: 1rem 2rem;
   margin: 0 -2rem 2rem -2rem;
   z-index: 100;
-  border-bottom: 1px solid rgba(176, 28, 46, 0.1);
+  border-bottom: 1px solid rgba(220, 95, 11, 0.1);
   text-align: center;
-  box-shadow: 0 2px 20px rgba(176, 28, 46, 0.08);
+  box-shadow: 0 2px 20px rgba(220, 95, 11, 0.08);
 }
 
 .nav-buttons a {
@@ -129,7 +152,7 @@ body {
   background: var(--primary-color);
   color: white !important;
   transform: translateY(-2px);
-  box-shadow: 0 4px 15px rgba(176, 28, 46, 0.3);
+  box-shadow: 0 4px 15px rgba(220, 95, 11, 0.3);
 }
 
 .nav-buttons a::before {
@@ -172,8 +195,8 @@ body {
   left: 0;
   right: 0;
   bottom: 0;
-  background: radial-gradient(ellipse at 20% 30%, rgba(239, 95, 115, 0.22) 0%, transparent 40%),
-              radial-gradient(ellipse at 80% 70%, rgba(126, 22, 38, 0.20) 0%, transparent 40%);
+  background: radial-gradient(ellipse at 20% 30%, rgba(245, 150, 80, 0.28) 0%, transparent 40%),
+              radial-gradient(ellipse at 80% 70%, rgba(110, 45, 5, 0.25) 0%, transparent 40%);
   pointer-events: none;
 }
 
@@ -373,7 +396,7 @@ h3 {
 }
 
 .topic-item:hover {
-  background: #fbe9ec;
+  background: #fcede2;
 }
 
 .topic-bullet {
@@ -388,7 +411,7 @@ h3 {
   border-radius: var(--border-radius);
   padding: 2rem;
   margin: 2rem 0;
-  box-shadow: 0 2px 10px rgba(176, 28, 46, 0.08);
+  box-shadow: 0 2px 10px rgba(220, 95, 11, 0.08);
 }
 
 .key-date-row {
@@ -396,7 +419,7 @@ h3 {
   justify-content: space-between;
   align-items: center;
   padding: 1.2rem 0;
-  border-bottom: 1px solid rgba(176, 28, 46, 0.1);
+  border-bottom: 1px solid rgba(220, 95, 11, 0.1);
 }
 
 .key-date-row:last-child {
@@ -494,7 +517,7 @@ h3 {
 
 .speaker-card {
   background: white;
-  border: 2px solid #f6d9de;
+  border: 2px solid #f5dccb;
   border-radius: var(--border-radius);
   padding: 1.75rem;
   box-shadow: var(--card-shadow);
@@ -516,7 +539,7 @@ h3 {
 
 .speaker-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(176,28,46,0.2);
+  box-shadow: 0 8px 25px rgba(220, 95, 11,0.2);
   border-color: var(--accent-light);
 }
 
@@ -537,7 +560,7 @@ h3 {
 
 .speaker-affiliation {
   font-size: 0.92rem;
-  color: var(--accent-color);
+  color: var(--safari-grey);
   font-weight: 500;
 }
 
@@ -619,12 +642,12 @@ h3 {
   letter-spacing: 0.8px;
   color: var(--text-light);
   font-weight: 600;
-  border-bottom: 2px solid #f6d9de;
+  border-bottom: 2px solid #f5dccb;
 }
 
 .schedule-table td {
   padding: 0.85rem 1rem;
-  border-bottom: 1px solid #f7e4e7;
+  border-bottom: 1px solid #f8e7db;
   vertical-align: top;
   line-height: 1.5;
 }
@@ -634,7 +657,7 @@ h3 {
 }
 
 .schedule-table tbody tr:hover {
-  background: #fdeef0;
+  background: #fdf1e8;
 }
 
 .time-cell {
@@ -748,7 +771,7 @@ h3 {
 }
 
 .material-item:hover {
-  background: #fbe9ec;
+  background: #fcede2;
 }
 
 .material-item strong {
@@ -815,7 +838,8 @@ h3 {
   text-align: center;
   padding: 2rem;
   margin-top: 3rem;
-  background: var(--primary-dark);
+  background: var(--safari-charcoal);
+  border-top: 4px solid var(--safari-orange);
   color: rgba(255,255,255,0.8);
   border-radius: var(--border-radius);
 }
@@ -871,6 +895,10 @@ h3 {
   
   .nav-brand {
     font-size: 1rem;
+  }
+
+  .nav-logo {
+    height: 32px;
   }
   
   .nav-links {
@@ -996,7 +1024,7 @@ h3 {
 
   .schedule-table tr {
     padding: 0.75rem 1rem;
-    border-bottom: 1px solid #f7e4e7;
+    border-bottom: 1px solid #f8e7db;
   }
 
   .schedule-table tr:last-child {
@@ -1127,7 +1155,7 @@ hr {
 }
 
 .organizer-affiliation {
-  color: var(--accent-color);
+  color: var(--safari-grey);
   font-weight: 500;
   margin-bottom: 0.5rem;
   font-size: 0.95rem;
@@ -1157,7 +1185,287 @@ hr {
 }
 
 .organizer-email a {
-  color: var(--primary-light) !important;
+  color: var(--primary-color) !important;
+}
+
+/* Speakers Section - same card style as organizers.
+   Talk title is always visible; abstract + bio expand on hover/keyboard focus.
+   Card spacing comes from the flex `gap` in the .speakers-section rule above. */
+.speakers-section {
+  margin: 2rem 0 1rem 0;
+}
+
+.speaker-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: var(--bg-light);
+  border-radius: var(--border-radius);
+  transition: box-shadow 0.3s ease, background 0.3s ease;
+  cursor: pointer;
+}
+
+.speaker-item:hover,
+.speaker-item:focus-within {
+  box-shadow: var(--card-shadow);
+  background: var(--organizer-bg);
+}
+
+.speaker-item:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.speaker-photo {
+  flex-shrink: 0;
+}
+
+.speaker-photo img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent-light);
+  transition: border-color 0.3s ease;
+}
+
+/* Fallback when a speaker has no photo yet */
+.speaker-initials {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid var(--accent-light);
+  background: var(--bg-gradient);
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.3s ease;
+}
+
+.speaker-item:hover .speaker-photo img,
+.speaker-item:focus-within .speaker-photo img,
+.speaker-item:hover .speaker-initials,
+.speaker-item:focus-within .speaker-initials {
+  border-color: var(--primary-color);
+}
+
+.speaker-badge {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--primary-color);
+  background: white;
+  border: 1px solid var(--accent-light);
+  border-radius: 20px;
+}
+
+.speaker-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.speaker-info h4 {
+  margin: 0 0 0.3rem 0;
+  color: var(--primary-color);
+  font-size: 1.2rem;
+}
+
+.speaker-info h4 a {
+  color: var(--primary-color) !important;
+  text-decoration: none;
+}
+
+.speaker-info h4 a:hover {
+  text-decoration: underline;
+}
+
+.speaker-item .speaker-talk-title {
+  background: white;
+  margin: 0.75rem 0 0 0;
+}
+
+.speaker-hint {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  margin-top: 0.5rem;
+  transition: opacity 0.2s ease;
+}
+
+.speaker-item:hover .speaker-hint,
+.speaker-item:focus-within .speaker-hint {
+  opacity: 0;
+}
+
+/* Animates to the content's natural height (no max-height guess). */
+.speaker-details {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.4s ease, opacity 0.3s ease;
+}
+
+.speaker-details-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.speaker-item:hover .speaker-details,
+.speaker-item:focus-within .speaker-details {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.speaker-abstract p,
+.speaker-bio p {
+  margin: 0 0 0.6rem 0;
+}
+
+.speaker-abstract p:last-child,
+.speaker-bio p:last-child {
+  margin-bottom: 0;
+}
+
+.speakers-more {
+  text-align: center;
+  color: var(--text-light);
+  font-style: italic;
+}
+
+/* Keynote speaker: filled badge and an orange edge on the card */
+.speaker-badge.speaker-badge-keynote {
+  color: white;
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.speaker-item.speaker-keynote {
+  box-shadow: inset 4px 0 0 var(--safari-orange);
+}
+
+/* Agenda links jump to a speaker card; keep it clear of the sticky nav bar */
+.speaker-item {
+  scroll-margin-top: 90px;
+}
+
+/* Agenda (built from _data/schedule.yml by _includes/agenda.html).
+   Fixed column widths keep both days' tables aligned. */
+.schedule-table {
+  table-layout: fixed;
+}
+
+.schedule-table th:nth-child(1) {
+  width: 130px;
+}
+
+.schedule-table th:nth-child(2) {
+  width: 34%;
+}
+
+.session-header .nowrap {
+  white-space: nowrap;
+}
+
+.schedule-table .time-end {
+  font-weight: 400;
+  color: var(--text-light);
+}
+
+.schedule-table .speaker-cell {
+  white-space: normal;
+  min-width: 0;
+}
+
+.schedule-table .speaker-cell a {
+  color: var(--primary-dark) !important;
+  text-decoration: none;
+}
+
+.schedule-table .speaker-cell a:hover {
+  text-decoration: underline;
+}
+
+.schedule-affiliation {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--text-light);
+}
+
+.title-tba {
+  color: var(--text-light);
+  font-style: italic;
+}
+
+.schedule-keynote {
+  background: var(--organizer-bg);
+}
+
+.schedule-keynote-label {
+  display: inline-block;
+  margin-right: 0.5rem;
+  padding: 0.05rem 0.55rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  vertical-align: 0.1em;
+  color: white;
+  background: var(--primary-color);
+  border-radius: 20px;
+}
+
+.schedule-row-break,
+.schedule-row-social {
+  background: var(--bg-light);
+}
+
+.schedule-table .schedule-label {
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.schedule-row-event .schedule-label {
+  color: var(--text-color);
+}
+
+.schedule-row-social .schedule-label {
+  font-style: italic;
+}
+
+/* Touch devices can't hover: always show talk details */
+@media (hover: none) {
+  .speaker-details {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+
+  .speaker-hint {
+    display: none;
+  }
+}
+
+/* On touch devices and small screens, keep placeholder ("coming soon") details
+   collapsed so the page isn't filled with lorem ipsum; tapping a card expands it. */
+@media (hover: none), (max-width: 768px) {
+  .speaker-coming-soon .speaker-details {
+    grid-template-rows: 0fr;
+    opacity: 0;
+  }
+
+  .speaker-coming-soon:focus-within .speaker-details {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
 }
 
 /* Event Location Section */
@@ -1217,7 +1525,7 @@ hr {
 }
 
 .past-edition-item:hover {
-  background: #fbe9ec;
+  background: #fcede2;
   transform: translateX(5px);
 }
 
@@ -1266,7 +1574,52 @@ hr {
   .organizer-email {
     font-size: 0.85rem;
   }
-  
+
+  /* Speakers: stack photo above text; details always visible on small screens */
+  .speaker-item {
+    flex-direction: column;
+    align-items: center;
+    padding: 1.25rem;
+    gap: 1rem;
+  }
+
+  .speaker-photo img,
+  .speaker-initials {
+    width: 80px;
+    height: 80px;
+  }
+
+  .speaker-initials {
+    font-size: 1.6rem;
+  }
+
+  .speaker-badge {
+    display: table;
+    margin: 0.4rem auto 0 auto;
+  }
+
+  .speaker-info {
+    width: 100%;
+  }
+
+  .speaker-info h4,
+  .speaker-affiliation {
+    text-align: center;
+  }
+
+  .speaker-info h4 {
+    font-size: 1.1rem;
+  }
+
+  .speaker-details {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+
+  .speaker-hint {
+    display: none;
+  }
+
   .event-grid {
     grid-template-columns: 1fr;
     gap: 1.5rem;
@@ -1328,7 +1681,7 @@ hr {
 
 .paper-card {
   background: white;
-  border: 2px solid #f6d9de;
+  border: 2px solid #f5dccb;
   border-radius: var(--border-radius);
   padding: 1.5rem;
   box-shadow: var(--card-shadow);
@@ -1350,7 +1703,7 @@ hr {
 
 .paper-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 25px rgba(176, 28, 46, 0.2);
+  box-shadow: 0 8px 25px rgba(220, 95, 11, 0.2);
   border-color: var(--accent-light);
 }
 
@@ -1369,7 +1722,7 @@ hr {
   line-height: 40px;
   font-size: 1.2rem;
   margin-bottom: 1rem;
-  box-shadow: 0 4px 10px rgba(176, 28, 46, 0.2);
+  box-shadow: 0 4px 10px rgba(220, 95, 11, 0.2);
 }
 
 .paper-authors {
@@ -1423,7 +1776,7 @@ hr {
 .paper-link:hover {
   background: var(--primary-dark);
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(176, 28, 46, 0.3);
+  box-shadow: 0 4px 12px rgba(220, 95, 11, 0.3);
 }
 
 @media (max-width: 768px) {
