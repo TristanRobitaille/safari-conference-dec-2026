@@ -17,7 +17,7 @@ The colours are CSS variables at the top of [style.scss](assets/css/style.scss).
 
 1. Add an entry to [_data/speakers.yml](_data/speakers.yml) (the file header lists the fields). Speakers appear in the order of that file.
 2. Add a square photo (about 360×360 JPEG) to [assets/images/speakers/](assets/images/speakers/) and put its file name in the entry's `photo` field. Without a photo, the card shows the speaker's initials.
-3. Confirmed speakers who haven't sent details yet carry `coming_soon: true` and placeholder (lorem ipsum) text. When their details arrive, replace the placeholder text and delete that line.
+3. Confirmed speakers who haven't sent details yet carry `coming_soon: true` and no title, abstract or bio; their card shows "Title to be announced". When their details arrive, add `title`, `abstract` and `bio` and delete the `coming_soon` line.
 4. A keynote speaker gets `keynote: true`, which adds a "Keynote" badge.
 
 Keynote speakers are listed first, then speakers with details, then the "coming soon" ones. The card markup is in [_includes/speaker-card.html](_includes/speaker-card.html). The talk title is always visible; the abstract and bio expand on hover (and are always shown on phones and tablets).

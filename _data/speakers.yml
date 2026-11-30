@@ -12,8 +12,9 @@
 #   abstract     Talk abstract (Markdown; leave a blank line between paragraphs)
 #   bio          Short bio (Markdown)
 #   coming_soon  true while the speaker hasn't sent details yet: shows a
-#                "Details coming soon" badge. When their details arrive, replace the
-#                placeholder title/abstract/bio and delete this line.
+#                "Details coming soon" badge and "Title to be announced" (no title,
+#                abstract or bio needed). When their details arrive, add title,
+#                abstract and bio and delete this line.
 #   keynote      true for a keynote speaker: shows a "Keynote" badge and lists them first.
 #
 # The agenda (_data/schedule.yml) refers to speakers by `name`, so if you rename a
@@ -25,44 +26,29 @@
   website: https://rbera.com
   photo: rahul-bera.jpg
   coming_soon: true
-  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
-  abstract: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  bio: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
 
 - name: Irem Boybat
   affiliation: IBM Research Europe – Zurich
   website: https://research.ibm.com/people/irem-boybat-kara
   photo: irem-boybat.jpg
   coming_soon: true
-  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
-  abstract: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  bio: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+# TODO: add photo and website.
+- name: Jeronimo Castrillon
+  affiliation: TU Dresden
+  coming_soon: true
 
 - name: Christina Giannoula
   affiliation: Max Planck Institute for Software Systems (MPI-SWS)
   website: https://cgiannoula.github.io
   photo: christina-giannoula.jpg
   coming_soon: true
-  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
-  abstract: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  bio: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
 
 - name: Juan Gómez Luna
   affiliation: NVIDIA
   website: https://scholar.google.com/citations?user=UXlFLY0AAAAJ
   photo: juan-gomez-luna.jpg
   coming_soon: true
-  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
-  abstract: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  bio: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
 
 # TODO: confirm current affiliation/title (Rivos was acquired by Meta in 2025).
 - name: Jawad Haj-Yahya
@@ -70,11 +56,6 @@
   website: https://scholar.google.com/citations?user=Pv1CVcIAAAAJ
   photo: jawad-haj-yahya.jpg
   coming_soon: true
-  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
-  abstract: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  bio: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
 
 # TODO: sources differ between "Intel" and "Intel Labs"; confirm with the speaker.
 - name: Nastaran Hajinazar
@@ -82,22 +63,16 @@
   website: https://scholar.google.com/citations?user=KxPZMbIAAAAJ
   photo: nastaran-hajinazar.jpg
   coming_soon: true
-  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
-  abstract: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  bio: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
 
 - name: Lana Josipović
   affiliation: ETH Zürich
   website: https://sites.google.com/view/lanajosipovic
   photo: lana-josipovic.jpg
   coming_soon: true
-  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
-  abstract: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  bio: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+
+# TODO: add affiliation, photo and website.
+- name: Konstantinos Kanellopoulos
+  coming_soon: true
 
 - name: Yu (Lenny) Liang
   affiliation: Inria Paris
@@ -108,6 +83,10 @@
     Modern storage devices offer low latency and high bandwidth, yet applications often cannot fully benefit from these capabilities because of software overhead in the I/O stack. This talk examines this problem through two complementary I/O paths: direct I/O and buffered I/O. I will first present UnICom (FAST 2026), which improves direct I/O completion efficiency under mixed compute- and I/O-intensive workloads, delivering consistently high I/O performance across different levels of CPU utilization. I will then turn to buffered I/O, where caching changes both the source of overhead and the opportunities for optimization. Our HotStorage 2026 study reveals that small buffered I/O requests are prevalent in database and mobile workloads, and that software overhead accounts for a particularly large fraction of their latency. It also examines the limitations of existing user-space caches and explores how to retain the benefits of the kernel page cache with lower access overhead. Together, these works motivate a broader reconsideration of how the I/O stack handles both storage access and cached data.
   bio: |
     Yu (Lenny) Liang is a tenured Research Scientist at Inria Paris. Before joining Inria in 2025, she was a Senior Researcher and Lecturer at ETH Zurich, working with the SAFARI Research Group. She received her Ph.D. from City University of Hong Kong in 2021. Her research interests include operating systems, memory management, storage systems, and hardware-software co-design.
+
+# TODO: add affiliation, photo and website.
+- name: Nika Mansouri Ghiasi
+  coming_soon: true
 
 - name: Haiyu Mao
   affiliation: King's College London
@@ -122,6 +101,10 @@
     Together, these two projects demonstrate how understanding what computation is truly necessary can enable more efficient AI systems, highlighting opportunities for application-aware optimisation and algorithm–architecture co-design.
   bio: |
     Haiyu Mao is an Assistant Professor in the Department of Engineering at King's College London. Her research focuses on high-performance and energy-efficient computing systems and architecture, with particular interests in processing-in-memory, memory and storage systems, algorithm–architecture co-design, and acceleration of AI and health-related applications. Before joining King's College London, she was a Postdoctoral Researcher in the SAFARI Research Group at ETH Zurich, working with Prof. Onur Mutlu. She received her Ph.D. from Tsinghua University, advised by Prof. Jiwu Shu.
+
+# TODO: add affiliation, photo and website.
+- name: Ataberk Olgun
+  coming_soon: true
 
 - name: Geraldo F. Oliveira
   affiliation: Huawei Research Zurich
@@ -138,11 +121,6 @@
   website: https://scholar.google.com/citations?user=Gyx0sUsAAAAJ
   photo: alexandra-sandulescu.jpg
   coming_soon: true
-  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
-  abstract: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  bio: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
 
 - name: Bertil Schmidt
   affiliation: Johannes Gutenberg University Mainz
@@ -153,6 +131,10 @@
     As biological data grows exponentially, the life sciences are rapidly shifting from model-driven to data-driven paradigms. Meeting the resulting demand for massive computational throughput requires leveraging parallel accelerators and heterogeneous computing architectures. Meanwhile, rapid advances in hardware specialization, data structures, and algorithm design continue to redefine performance boundaries. Groundbreaking tools such as AlphaFold and Foldseek have revolutionized 3D protein structure prediction and search, yet their severe computational and memory demands make hardware acceleration essential for practical deployment. While modern accelerator systems offer transformative potential, they also expose fundamental architectural challenges: managing explosive omics data growth, minimizing costly data movement across memory hierarchies, improving energy efficiency, and achieving tight hardware-software co-design to maximize end-to-end throughput. In this talk, I will focus on modern GPU architectures and examine how massively parallel algorithms and data structures can be co-designed with the underlying hardware to accelerate core workloads in bioinformatics and the life sciences. Through concrete examples, I will illustrate how accelerator-aware algorithmic design, memory hierarchy optimization, and architectural innovation can collectively overcome memory and compute bottlenecks to unlock scalable, sustainable computational workflows.
   bio: |
     Bertil Schmidt is a tenured Full Professor of High-Performance Computing (HPC) at Johannes Gutenberg University (JGU) Mainz and an Adjunct Professor at the Singapore Institute of Technology (SIT), having previously served on the faculty at Nanyang Technological University (NTU). His research group develops massively parallel algorithms and software tools for analyzing large-scale bioinformatics datasets across diverse platforms, including GPUs, FPGAs, and leadership-class supercomputers. Recognized for his pioneering work in GPU computing, he is a recipient of an inaugural CUDA Academic Partnership award, a CUDA Professor Partnership, three IEEE Best Paper Awards (IEEE ASAP 2009, IEEE ASAP 2015, and IEEE HiPC 2020), and ongoing industry support from NVIDIA and AMD. Through an active collaboration with Shandong University, his team has created parallel life science methods capable of scaling across tens of thousands of nodes on top-ranked supercomputers, including the #1-ranked LineShine system. In addition to authoring the upper-level textbook *Parallel Programming: Concepts and Practice*, he serves as an Associate Editor for both the Journal of Parallel and Distributed Computing (JPDC) and the Journal of Computational Science (JoCS).
+
+# TODO: add affiliation, photo and website.
+- name: Gagandeep Singh
+  coming_soon: true
 
 # Keynote speaker (planning sheet: "KEYNOTE talk").
 - name: Per Stenström
@@ -177,19 +159,9 @@
   website: https://eclectx.org/
   photo: nima-taherinejad.jpg
   coming_soon: true
-  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
-  abstract: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  bio: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
 
 # TODO: no photo found yet (initials are shown); add one to assets/images/speakers/.
 - name: Osman Unsal
   affiliation: Barcelona Supercomputing Center
   website: https://www.bsc.es/unsal-uder-osman-sabri
   coming_soon: true
-  title: "Lorem Ipsum Dolor Sit Amet: Consectetur Adipiscing Elit"
-  abstract: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  bio: |
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.

@@ -1,16 +1,7 @@
 # Agenda shown in the "Agenda" section of index.md (markup: _includes/agenda.html).
 #
-# DRAFT (26 Nov 2026), not yet agreed with Onur. 35-minute talk slots as in 2025;
-# the keynote gets 1 hour. Day 1 is an afternoon programme (lunch is catered on
-# Dec 15 only); Day 2 is a full day.
-# Speaker availability (planning sheet and replies):
-#   - Per Stenström: keynote, 1 hour
-#   - Haiyu Mao: prefers Dec 14 afternoon     - Irem Boybat: prefers Dec 14
-#   - Bertil Schmidt: arrives Mon ~noon, leaves Tue early afternoon
-#   - Yu (Lenny) Liang: any time Dec 14; must leave by 15:00 on Dec 15
-#   - Geraldo F. Oliveira: any time on either day
-#   - Christina Giannoula: travelling Dec 14, talk on Dec 15
-#   - Nastaran Hajinazar: "Dec 14 only" (read like Christina's row: not on Dec 14)
+# DRAFT (30 Nov 2026), from the SAFARI-Conference26-Agenda Google Doc. 35-minute talk
+# slots; the keynote gets 1 hour. Day 1 runs 11:00-17:00, Day 2 runs 08:00-18:00.
 #
 # Each item has a `time` (start, "HH:MM") and either:
 #   speaker: <name>       a talk; must match a `name` in _data/speakers.yml exactly.
@@ -25,24 +16,31 @@
   date: Monday, December 14
   room: HG F 26.1
   items:
-    - time: "13:30"
+    - time: "11:00"
       type: event
       label: Welcome and opening remarks
-    - time: "13:45"
+    - time: "11:10"
       type: keynote
       speaker: Per Stenström
-    - time: "14:45"
-      speaker: Yu (Lenny) Liang
-    - time: "15:20"
-      speaker: Haiyu Mao
-    - time: "15:55"
+    - time: "12:10"
+      speaker: Jeronimo Castrillon
+    - time: "12:45"
       type: break
-      label: Break
-    - time: "16:25"
+      label: Lunch
+    - time: "13:45"
       speaker: Irem Boybat
-    - time: "17:00"
+    - time: "14:20"
+      speaker: Christina Giannoula
+    - time: "14:55"
+      type: break
+      label: Coffee break
+    - time: "15:15"
       speaker: Bertil Schmidt
-      end: "17:35"
+    - time: "15:50"
+      speaker: Nastaran Hajinazar
+    - time: "16:25"
+      speaker: Gagandeep Singh
+      end: "17:00"
     - time: Evening
       type: social
       label: Speakers' dinner (by invitation)
@@ -51,39 +49,42 @@
   date: Tuesday, December 15
   room: HG F 26.3
   items:
-    - time: "09:00"
-      speaker: Christina Giannoula
-    - time: "09:35"
-      speaker: Nastaran Hajinazar
-    - time: "10:10"
-      speaker: Lana Josipović
-    - time: "10:45"
+    - time: "08:00"
+      speaker: Ataberk Olgun
+    - time: "08:35"
+      speaker: Nima TaheriNejad
+    - time: "09:10"
+      speaker: Osman Unsal
+    - time: "09:45"
+      speaker: Jawad Haj-Yahya
+    - time: "10:20"
       type: break
       label: Coffee break
-    - time: "11:15"
+    - time: "10:50"
       speaker: Juan Gómez Luna
-    - time: "11:50"
-      speaker: Rahul Bera
-    - time: "12:25"
+    - time: "11:25"
+      speaker: Lana Josipović
+    - time: "12:00"
+      speaker: Yu (Lenny) Liang
+    - time: "12:35"
       type: break
       label: Lunch
-    - time: "13:45"
-      speaker: Geraldo F. Oliveira
-    - time: "14:20"
+    - time: "13:35"
       speaker: Alexandra Sandulescu
-    - time: "14:55"
-      speaker: Jawad Haj-Yahya
-    - time: "15:30"
+    - time: "14:10"
+      speaker: Nika Mansouri Ghiasi
+    - time: "14:45"
+      speaker: Konstantinos Kanellopoulos
+    - time: "15:20"
       type: break
       label: Coffee break
-    - time: "16:00"
-      speaker: Nima TaheriNejad
-    - time: "16:35"
-      speaker: Osman Unsal
-    - time: "17:10"
+    - time: "15:50"
+      speaker: Rahul Bera
+    - time: "16:25"
+      speaker: Haiyu Mao
+    - time: "17:00"
+      speaker: Geraldo F. Oliveira
+    - time: "17:35"
       type: event
       label: Closing remarks
-      end: "17:25"
-    - time: Evening
-      type: social
-      label: Speakers' dinner (by invitation)
+      end: "17:45"

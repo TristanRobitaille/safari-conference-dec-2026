@@ -1,6 +1,7 @@
 {%- comment -%}
   One speaker card. Expects `speaker` (an entry from _data/speakers.yml).
-  Without a photo, the speaker's initials are shown instead.
+  Without a photo, the speaker's initials are shown instead. Speakers marked
+  coming_soon show "Title to be announced" and no abstract/bio.
 {%- endcomment -%}
 {%- assign name_parts = speaker.name | split: " " -%}
 <div class="speaker-item{% if speaker.coming_soon %} speaker-coming-soon{% endif %}{% if speaker.keynote %} speaker-keynote{% endif %}" id="speaker-{{ speaker.name | slugify: 'latin' }}" tabindex="0">
@@ -14,6 +15,9 @@
   <div class="speaker-info">
     <h4>{% if speaker.website %}<a href="{{ speaker.website }}" target="_blank" rel="noopener">{{ speaker.name }}</a>{% else %}{{ speaker.name }}{% endif %}{% if speaker.keynote %} <span class="speaker-badge speaker-badge-keynote">Keynote</span>{% endif %}{% if speaker.coming_soon %} <span class="speaker-badge">Details coming soon</span>{% endif %}</h4>
     <div class="speaker-affiliation">{{ speaker.affiliation }}</div>
+    {%- if speaker.coming_soon or speaker.title == nil %}
+    <div class="speaker-talk-title title-tba">Title to be announced</div>
+    {%- else %}
     <div class="speaker-talk-title">{{ speaker.title }}</div>
     <div class="speaker-hint">Hover for abstract &amp; bio</div>
     <div class="speaker-details">
@@ -24,5 +28,6 @@
         <div class="speaker-bio">{{ speaker.bio | markdownify }}</div>
       </div>
     </div>
+    {%- endif %}
   </div>
 </div>

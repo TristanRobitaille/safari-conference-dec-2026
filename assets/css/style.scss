@@ -1454,8 +1454,8 @@ hr {
   }
 }
 
-/* On touch devices and small screens, keep placeholder ("coming soon") details
-   collapsed so the page isn't filled with lorem ipsum; tapping a card expands it. */
+/* On touch devices and small screens, keep "coming soon" details collapsed;
+   tapping a card expands it. */
 @media (hover: none), (max-width: 768px) {
   .speaker-coming-soon .speaker-details {
     grid-template-rows: 0fr;
@@ -1793,3 +1793,10 @@ hr {
   }
 }
 
+
+/* "Title to be announced" on cards of speakers who haven't sent details yet */
+.speaker-talk-title.title-tba {
+  font-style: italic;
+  color: var(--text-light);
+  font-weight: 400;
+}
