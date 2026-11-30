@@ -1,7 +1,8 @@
 # Agenda shown in the "Agenda" section of index.md (markup: _includes/agenda.html).
 #
-# DRAFT (30 Nov 2026), from the SAFARI-Conference26-Agenda Google Doc. 35-minute talk
-# slots; the keynote gets 1 hour. Day 1 runs 11:00-17:00, Day 2 runs 08:00-18:00.
+# DRAFT (30 Nov 2026), from the SAFARI-Conference26-Agenda Google Doc. 25-minute talk
+# slots; the keynote gets 1 hour. Day 1 runs 11:00-16:00, Day 2 runs 09:00-16:35.
+# Constraints: Bertil on Mon afternoon; Lenny before 15:00 on Tue; Alexandra 13:00-16:00.
 #
 # Each item has a `time` (start, "HH:MM") and either:
 #   speaker: <name>       a talk; must match a `name` in _data/speakers.yml exactly.
@@ -24,23 +25,23 @@
       speaker: Per Stenström
     - time: "12:10"
       speaker: Jeronimo Castrillon
-    - time: "12:45"
+    - time: "12:35"
       type: break
       label: Lunch
-    - time: "13:45"
+    - time: "13:35"
       speaker: Irem Boybat
-    - time: "14:20"
+    - time: "14:00"
       speaker: Christina Giannoula
-    - time: "14:55"
+    - time: "14:25"
       type: break
       label: Coffee break
-    - time: "15:15"
+    - time: "14:45"
       speaker: Bertil Schmidt
-    - time: "15:50"
+    - time: "15:10"
       speaker: Nastaran Hajinazar
-    - time: "16:25"
+    - time: "15:35"
       speaker: Gagandeep Singh
-      end: "17:00"
+      end: "16:00"
     - time: Evening
       type: social
       label: Speakers' dinner (by invitation)
@@ -49,42 +50,42 @@
   date: Tuesday, December 15
   room: HG F 26.3
   items:
-    - time: "08:00"
+    - time: "09:00"
       speaker: Ataberk Olgun
-    - time: "08:35"
+    - time: "09:25"
       speaker: Nima TaheriNejad
-    - time: "09:10"
+    - time: "09:50"
       speaker: Osman Unsal
-    - time: "09:45"
+    - time: "10:15"
       speaker: Jawad Haj-Yahya
-    - time: "10:20"
+    - time: "10:40"
       type: break
       label: Coffee break
-    - time: "10:50"
+    - time: "11:10"
       speaker: Juan Gómez Luna
-    - time: "11:25"
+    - time: "11:35"
       speaker: Lana Josipović
     - time: "12:00"
       speaker: Yu (Lenny) Liang
-    - time: "12:35"
+    - time: "12:25"
       type: break
       label: Lunch
-    - time: "13:35"
+    - time: "13:25"
       speaker: Alexandra Sandulescu
-    - time: "14:10"
+    - time: "13:50"
       speaker: Nika Mansouri Ghiasi
-    - time: "14:45"
+    - time: "14:15"
       speaker: Konstantinos Kanellopoulos
-    - time: "15:20"
+    - time: "14:40"
       type: break
       label: Coffee break
-    - time: "15:50"
+    - time: "15:10"
       speaker: Rahul Bera
-    - time: "16:25"
+    - time: "15:35"
       speaker: Haiyu Mao
-    - time: "17:00"
+    - time: "16:00"
       speaker: Geraldo F. Oliveira
-    - time: "17:35"
+    - time: "16:25"
       type: event
       label: Closing remarks
-      end: "17:45"
+      end: "16:35"
