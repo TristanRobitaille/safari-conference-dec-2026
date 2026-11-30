@@ -1,7 +1,7 @@
 # Agenda shown in the "Agenda" section of index.md (markup: _includes/agenda.html).
 #
 # DRAFT (30 Nov 2026), from the SAFARI-Conference26-Agenda Google Doc. 25-minute talk
-# slots; the keynote gets 1 hour. Day 1 runs 11:00-16:00, Day 2 runs 09:00-16:35.
+# slots; the keynote gets 1 hour. Day 1 runs 11:00-17:00 (full), Day 2 runs 09:00-15:45.
 # Constraints: Bertil on Mon afternoon; Lenny before 15:00 on Tue; Alexandra 13:00-16:00.
 #
 # Each item has a `time` (start, "HH:MM") and either:
@@ -26,22 +26,26 @@
     - time: "12:10"
       speaker: Jeronimo Castrillon
     - time: "12:35"
+      speaker: Yu (Lenny) Liang
+    - time: "13:00"
       type: break
       label: Lunch
-    - time: "13:35"
-      speaker: Irem Boybat
     - time: "14:00"
-      speaker: Christina Giannoula
+      speaker: Irem Boybat
     - time: "14:25"
+      speaker: Christina Giannoula
+    - time: "14:50"
+      speaker: Haiyu Mao
+    - time: "15:15"
       type: break
       label: Coffee break
-    - time: "14:45"
+    - time: "15:45"
       speaker: Bertil Schmidt
-    - time: "15:10"
+    - time: "16:10"
       speaker: Nastaran Hajinazar
-    - time: "15:35"
+    - time: "16:35"
       speaker: Gagandeep Singh
-      end: "16:00"
+      end: "17:00"
     - time: Evening
       type: social
       label: Speakers' dinner (by invitation)
@@ -66,26 +70,22 @@
     - time: "11:35"
       speaker: Lana Josipović
     - time: "12:00"
-      speaker: Yu (Lenny) Liang
-    - time: "12:25"
       type: break
       label: Lunch
-    - time: "13:25"
+    - time: "13:00"
       speaker: Alexandra Sandulescu
-    - time: "13:50"
+    - time: "13:25"
       speaker: Nika Mansouri Ghiasi
-    - time: "14:15"
+    - time: "13:50"
       speaker: Konstantinos Kanellopoulos
-    - time: "14:40"
+    - time: "14:15"
       type: break
       label: Coffee break
-    - time: "15:10"
+    - time: "14:45"
       speaker: Rahul Bera
-    - time: "15:35"
-      speaker: Haiyu Mao
-    - time: "16:00"
+    - time: "15:10"
       speaker: Geraldo F. Oliveira
-    - time: "16:25"
+    - time: "15:35"
       type: event
       label: Closing remarks
-      end: "16:35"
+      end: "15:45"
