@@ -33,9 +33,10 @@
   photo: irem-boybat.jpg
   coming_soon: true
 
-# TODO: add photo and website.
+# TODO: add website.
 - name: Jeronimo Castrillon
   affiliation: TU Dresden
+  photo: jeronimo-castrillon.jpg
   coming_soon: true
 
 - name: Christina Giannoula
@@ -70,8 +71,9 @@
   photo: lana-josipovic.jpg
   coming_soon: true
 
-# TODO: add affiliation, photo and website.
+# TODO: add affiliation and website.
 - name: Konstantinos Kanellopoulos
+  photo: konstantinos-kanellopoulos.jpg
   coming_soon: true
 
 - name: Yu (Lenny) Liang
@@ -84,8 +86,9 @@
   bio: |
     Yu (Lenny) Liang is a tenured Research Scientist at Inria Paris. Before joining Inria in 2025, she was a Senior Researcher and Lecturer at ETH Zurich, working with the SAFARI Research Group. She received her Ph.D. from City University of Hong Kong in 2021. Her research interests include operating systems, memory management, storage systems, and hardware-software co-design.
 
-# TODO: add affiliation, photo and website.
+# TODO: add affiliation and website.
 - name: Nika Mansouri Ghiasi
+  photo: nika-mansouri-ghiasi.jpg
   coming_soon: true
 
 - name: Haiyu Mao
@@ -102,8 +105,9 @@
   bio: |
     Haiyu Mao is an Assistant Professor in the Department of Engineering at King's College London. Her research focuses on high-performance and energy-efficient computing systems and architecture, with particular interests in processing-in-memory, memory and storage systems, algorithm–architecture co-design, and acceleration of AI and health-related applications. Before joining King's College London, she was a Postdoctoral Researcher in the SAFARI Research Group at ETH Zurich, working with Prof. Onur Mutlu. She received her Ph.D. from Tsinghua University, advised by Prof. Jiwu Shu.
 
-# TODO: add affiliation, photo and website.
+# TODO: add affiliation and website.
 - name: Ataberk Olgun
+  photo: ataberk-olgun.jpg
   coming_soon: true
 
 - name: Geraldo F. Oliveira
@@ -132,8 +136,9 @@
   bio: |
     Bertil Schmidt is a tenured Full Professor of High-Performance Computing (HPC) at Johannes Gutenberg University (JGU) Mainz and an Adjunct Professor at the Singapore Institute of Technology (SIT), having previously served on the faculty at Nanyang Technological University (NTU). His research group develops massively parallel algorithms and software tools for analyzing large-scale bioinformatics datasets across diverse platforms, including GPUs, FPGAs, and leadership-class supercomputers. Recognized for his pioneering work in GPU computing, he is a recipient of an inaugural CUDA Academic Partnership award, a CUDA Professor Partnership, three IEEE Best Paper Awards (IEEE ASAP 2009, IEEE ASAP 2015, and IEEE HiPC 2020), and ongoing industry support from NVIDIA and AMD. Through an active collaboration with Shandong University, his team has created parallel life science methods capable of scaling across tens of thousands of nodes on top-ranked supercomputers, including the #1-ranked LineShine system. In addition to authoring the upper-level textbook *Parallel Programming: Concepts and Practice*, he serves as an Associate Editor for both the Journal of Parallel and Distributed Computing (JPDC) and the Journal of Computational Science (JoCS).
 
-# TODO: add affiliation, photo and website.
+# TODO: add affiliation and website.
 - name: Gagandeep Singh
+  photo: gagandeep-singh.jpg
   coming_soon: true
 
 # Keynote speaker (planning sheet: "KEYNOTE talk").
@@ -160,8 +165,8 @@
   photo: nima-taherinejad.jpg
   coming_soon: true
 
-# TODO: no photo found yet (initials are shown); add one to assets/images/speakers/.
 - name: Osman Unsal
   affiliation: Barcelona Supercomputing Center
   website: https://www.bsc.es/unsal-uder-osman-sabri
+  photo: osman-unsal.jpg
   coming_soon: true
