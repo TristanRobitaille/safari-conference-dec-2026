@@ -69,7 +69,7 @@
   affiliation: Intel
   website: https://scholar.google.com/citations?user=KxPZMbIAAAAJ
   photo: nastaran-hajinazar.jpg
-  coming_soon: true
+  title: "Bridging Devices and Memory: An Architectural Overview of Intel VT-d"
 
 - name: Lana Josipović
   affiliation: ETH Zürich
