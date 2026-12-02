@@ -56,7 +56,7 @@
   affiliation: Meta
   website: https://scholar.google.com/citations?user=Pv1CVcIAAAAJ
   photo: jawad-haj-yahya.jpg
-  coming_soon: true
+  title: "Taming the Swing: Power Dynamics of AI Data Centers, from Nanoseconds to Megawatts"
 
 # TODO: sources differ between "Intel" and "Intel Labs"; confirm with the speaker.
 - name: Nastaran Hajinazar
