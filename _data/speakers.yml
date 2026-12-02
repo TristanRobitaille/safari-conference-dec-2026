@@ -57,7 +57,8 @@
   website: https://scholar.google.com/citations?user=Pv1CVcIAAAAJ
   photo: jawad-haj-yahya.jpg
   title: "Taming the Swing: Power Dynamics of AI Data Centers, from Nanoseconds to Megawatts"
-  bio: | Dr. Jawad Haj-Yahya is a Principal Architect at Meta Switzerland with over two decades of experience in computer architecture and power management. A recipient of the prestigious Intel Achievement Award, he has previously held senior research and architectural roles at Rivos Inc., Intel, Huawei, ETH Zurich, A*STAR, and NTU Singapore. Dr. Haj-Yahya specializes in energy-efficient systems and hardware security, holds over 10 US patents, and is a published author in leading journals and conferences, including ISCA, MICRO, and HPCA. 
+  bio: | 
+    Dr. Jawad Haj-Yahya is a Principal Architect at Meta Switzerland with over two decades of experience in computer architecture and power management. A recipient of the prestigious Intel Achievement Award, he has previously held senior research and architectural roles at Rivos Inc., Intel, Huawei, ETH Zurich, A*STAR, and NTU Singapore. Dr. Haj-Yahya specializes in energy-efficient systems and hardware security, holds over 10 US patents, and is a published author in leading journals and conferences, including ISCA, MICRO, and HPCA. 
 
 # TODO: sources differ between "Intel" and "Intel Labs"; confirm with the speaker.
 - name: Nastaran Hajinazar
