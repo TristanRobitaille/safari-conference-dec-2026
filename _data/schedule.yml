@@ -4,7 +4,7 @@
 # slots; the keynote gets 1 hour. Day 1 runs 11:00-17:00 (full), Day 2 runs 09:00-16:10.
 # Constraints: Bertil on Mon afternoon; Lenny before 15:00 on Tue; Alexandra 13:00-16:00;
 # Pramod must leave by Mon early afternoon (so before lunch); Lenny free all Mon;
-# Christina arrives Mon evening (talk on Tue);
+# Ataberk not available Mon 12:00-15:00; Christina arrives Mon evening (talk on Tue);
 # Jawad on Tue afternoon.
 #
 # Each item has a `time` (start, "HH:MM") and either:
