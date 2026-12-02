@@ -27,6 +27,12 @@
   photo: rahul-bera.jpg
   title: "Designing Next-Generation Microarchitecture: using AI, for AI"
 
+- name: Pramod Bhatotia
+  affiliation: Technical University of Munich
+  website: https://dse.in.tum.de/bhatotia/
+  photo: pramod-bhatotia.jpg
+  coming_soon: true
+
 - name: Irem Boybat
   affiliation: IBM Research Europe – Zurich
   website: https://research.ibm.com/people/irem-boybat-kara

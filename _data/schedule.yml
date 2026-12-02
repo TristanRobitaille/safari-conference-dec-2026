@@ -1,8 +1,11 @@
 # Agenda shown in the "Agenda" section of index.md (markup: _includes/agenda.html).
 #
 # DRAFT (30 Nov 2026), from the SAFARI-Conference26-Agenda Google Doc. 25-minute talk
-# slots; the keynote gets 1 hour. Day 1 runs 11:00-17:00 (full), Day 2 runs 09:00-15:45.
-# Constraints: Bertil on Mon afternoon; Lenny before 15:00 on Tue; Alexandra 13:00-16:00.
+# slots; the keynote gets 1 hour. Day 1 runs 11:00-17:00 (full), Day 2 runs 09:00-16:10.
+# Constraints: Bertil on Mon afternoon; Lenny before 15:00 on Tue; Alexandra 13:00-16:00;
+# Pramod must leave by Mon early afternoon (so before lunch); Lenny free all Mon;
+# Christina arrives Mon evening (talk on Tue);
+# Jawad on Tue afternoon.
 #
 # Each item has a `time` (start, "HH:MM") and either:
 #   speaker: <name>       a talk; must match a `name` in _data/speakers.yml exactly.
@@ -26,14 +29,14 @@
     - time: "12:10"
       speaker: Jeronimo Castrillon
     - time: "12:35"
-      speaker: Yu (Lenny) Liang
+      speaker: Pramod Bhatotia
     - time: "13:00"
       type: break
       label: Lunch
     - time: "14:00"
       speaker: Irem Boybat
     - time: "14:25"
-      speaker: Christina Giannoula
+      speaker: Yu (Lenny) Liang
     - time: "14:50"
       speaker: Haiyu Mao
     - time: "15:15"
@@ -58,7 +61,7 @@
     - time: "09:50"
       speaker: Osman Unsal
     - time: "10:15"
-      speaker: Jawad Haj-Yahya
+      speaker: Christina Giannoula
     - time: "10:40"
       type: break
       label: Coffee break
@@ -79,10 +82,12 @@
       type: break
       label: Coffee break
     - time: "14:45"
-      speaker: Rahul Bera
+      speaker: Jawad Haj-Yahya
     - time: "15:10"
-      speaker: Geraldo F. Oliveira
+      speaker: Rahul Bera
     - time: "15:35"
+      speaker: Geraldo F. Oliveira
+    - time: "16:00"
       type: event
       label: Closing remarks
-      end: "15:45"
+      end: "16:10"
