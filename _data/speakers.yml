@@ -25,7 +25,7 @@
   affiliation: Huawei Research Zurich
   website: https://rbera.com
   photo: rahul-bera.jpg
-  coming_soon: true
+  title: "Designing Next-Generation Microarchitecture: using AI, for AI"
 
 - name: Irem Boybat
   affiliation: IBM Research Europe – Zurich
@@ -49,7 +49,7 @@
   affiliation: NVIDIA
   website: https://scholar.google.com/citations?user=UXlFLY0AAAAJ
   photo: juan-gomez-luna.jpg
-  coming_soon: true
+  title: "Parallel Bidirectional A* Search for GPU-Accelerated Pathfinding"
 
 # TODO: confirm current affiliation/title (Rivos was acquired by Meta in 2025).
 - name: Jawad Haj-Yahya
