@@ -49,7 +49,7 @@
   affiliation: Max Planck Institute for Software Systems (MPI-SWS)
   website: https://cgiannoula.github.io
   photo: christina-giannoula.jpg
-  coming_soon: true
+  title: "Hardware-Aware & Application-Aware Kernels for Physical AI"
 
 - name: Juan Gómez Luna
   affiliation: NVIDIA
