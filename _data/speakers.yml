@@ -31,7 +31,11 @@
   affiliation: Technical University of Munich
   website: https://dse.in.tum.de/bhatotia/
   photo: pramod-bhatotia.jpg
-  coming_soon: true
+  title: "Coherent & Composable HW/SW Abstractions for Heterogeneous Disaggregated Computing"
+  abstract: |
+    Data centers increasingly combine CPUs, GPUs and other accelerators around memory that is pooled through coherent interconnects such as CXL. But each device has its own coherence protocol and memory model, and CXL does not reconcile them, so sharing memory gives software no clear guarantees. This talk presents abstractions that make such hardware work together correctly. In hardware, these are automatically synthesized and formally verified CXL coherence bridges. On top of them come CPU–GPU and cross-rack shared memory, and explicit sharing contracts for software.
+  bio: |
+    Pramod Bhatotia is a Full Professor at the Technical University of Munich (TUM), where he leads the Systems Research Group: https://dse.in.tum.de/
 
 - name: Irem Boybat
   affiliation: IBM Research Europe – Zurich
