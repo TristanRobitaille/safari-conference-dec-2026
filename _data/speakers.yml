@@ -191,9 +191,9 @@
   website: https://eclectx.org/
   photo: nima-taherinejad.jpg
   coming_soon: true
-  title: "A "Safar" with SAFARI to Eclectic Areas of ECLECTX Activities"
+  title: "A ""Safar"" with SAFARI to Eclectic Areas of ECLECTX Activities"
   abstract: |
-    In this talk, we go on a journey ("Safar") with you to a selection of our activities at the EclectX team, with two key foci; First we look into Digital Processing using ReRAM, the challenges it faces, recent advances we have made, and some of thequestions that remain open. We will have a look into some of the parallels (and anti-parallels) to Processing using DRAM. Next, we throw a glance into what we can do with wearable devices to monitor physical and mental health, what are the some of the key practical and computational challenges they face, and what drove us to develop a new modular and (to be) open-source(d) wearable ecosystem.
+    In this talk, we go on a journey (""Safar"") with you to a selection of our activities at the EclectX team, with two key foci; First we look into Digital Processing using ReRAM, the challenges it faces, recent advances we have made, and some of thequestions that remain open. We will have a look into some of the parallels (and anti-parallels) to Processing using DRAM. Next, we throw a glance into what we can do with wearable devices to monitor physical and mental health, what are the some of the key practical and computational challenges they face, and what drove us to develop a new modular and (to be) open-source(d) wearable ecosystem.
 
 - name: Osman Unsal
   affiliation: Barcelona Supercomputing Center
