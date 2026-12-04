@@ -89,8 +89,10 @@
 
 # TODO: add affiliation and website.
 - name: Konstantinos Kanellopoulos
+  affiliation: ETH Zürich
+  website: https://konkanello.github.io
   photo: konstantinos-kanellopoulos.jpg
-  coming_soon: true
+  title: "Symphony of the Stack: Memory-Centric Cooperation In, Across and Beyond Computing Layers"
 
 - name: Yu (Lenny) Liang
   affiliation: Inria Paris
@@ -104,6 +106,7 @@
 
 # TODO: add affiliation and website.
 - name: Nika Mansouri Ghiasi
+  affiliation: ETH Zürich
   website: https://nikamgh.github.io
   photo: nika-mansouri-ghiasi.jpg
   coming_soon: true
