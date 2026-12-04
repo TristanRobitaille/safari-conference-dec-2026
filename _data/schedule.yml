@@ -1,7 +1,7 @@
 # Agenda shown in the "Agenda" section of index.md (markup: _includes/agenda.html).
 #
 # DRAFT (30 Nov 2026), from the SAFARI-Conference26-Agenda Google Doc. 25-minute talk
-# slots; the keynote gets 1 hour. Day 1 runs 11:00-17:00 (full), Day 2 runs 09:00-16:10.
+# slots; the keynote gets 1 hour. Day 1 runs 10:30-17:00 (full), Day 2 runs 09:00-15:45.
 # Constraints: Bertil on Mon afternoon; Lenny before 15:00 on Tue; Alexandra 13:00-16:00;
 # Pramod must leave by Mon early afternoon (so before lunch); Lenny free all Mon;
 # Ataberk not available Mon 12:00-15:00; Christina arrives Mon evening (talk on Tue);
@@ -20,30 +20,35 @@
   date: Monday, December 14
   room: HG F 26.1
   items:
-    - time: "11:00"
+    - time: "10:30"
       type: event
       label: Welcome and opening remarks
-    - time: "11:10"
+    - time: "10:40"
       type: keynote
       speaker: Per Stenström
-    - time: "12:10"
+    - time: "11:40"
+      type: break
+      label: Break
+    - time: "11:50"
       speaker: Jeronimo Castrillon
-    - time: "12:35"
+    - time: "12:15"
       speaker: Pramod Bhatotia
-    - time: "13:00"
+    - time: "12:40"
+      speaker: Nika Mansouri Ghiasi
+    - time: "13:05"
       type: break
       label: Lunch
     - time: "14:00"
       speaker: Irem Boybat
     - time: "14:25"
-      speaker: Juan Gómez Luna
-    - time: "14:50"
       speaker: Haiyu Mao
-    - time: "15:15"
+    - time: "14:50"
       type: break
       label: Coffee break
-    - time: "15:45"
+    - time: "15:20"
       speaker: Bertil Schmidt
+    - time: "15:45"
+      speaker: Juan Gómez Luna
     - time: "16:10"
       speaker: Nastaran Hajinazar
     - time: "16:35"
@@ -75,19 +80,17 @@
     - time: "13:00"
       speaker: Alexandra Sandulescu
     - time: "13:25"
-      speaker: Nika Mansouri Ghiasi
-    - time: "13:50"
       speaker: Konstantinos Kanellopoulos
-    - time: "14:15"
+    - time: "13:50"
       type: break
       label: Coffee break
-    - time: "14:45"
+    - time: "14:20"
       speaker: Jawad Haj-Yahya
-    - time: "15:10"
+    - time: "14:45"
       speaker: Rahul Bera
-    - time: "15:35"
+    - time: "15:10"
       speaker: Geraldo F. Oliveira
-    - time: "16:00"
+    - time: "15:35"
       type: event
       label: Closing remarks
-      end: "16:10"
+      end: "15:45"
