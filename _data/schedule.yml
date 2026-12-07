@@ -91,6 +91,8 @@
     - time: "15:35"
       speaker: Geraldo F. Oliveira
     - time: "16:00"
+      speaker: Lois Orosa
+    - time: "16:25"
       type: event
       label: Closing remarks
       end: "16:10"
