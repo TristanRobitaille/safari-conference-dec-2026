@@ -64,10 +64,10 @@
     - time: "09:50"
       speaker: Osman Unsal
     - time: "10:15"
-      speaker: Christina Giannoula
-    - time: "10:40"
       type: break
       label: Coffee break
+    - time: "10:45"
+      speaker: Christina Giannoula    
     - time: "11:10"
       speaker: Yu (Lenny) Liang
     - time: "11:35"
