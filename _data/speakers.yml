@@ -47,7 +47,11 @@
 - name: Jeronimo Castrillon
   affiliation: TU Dresden
   photo: jeronimo-castrillon.jpg
-  coming_soon: true
+  title: "Compilers for Near and In-Memory Computing Systems"
+  abstract: |
+    Near and in-memory computing (IMC) architectures represent a promising avenue to transcend the energy-delay bottlenecks of classical Von Neumann systems. While manual designs have demonstrated orders of magnitude improvements in efficiency, the lack of unified software stacks limits their general adoption and design-space exploration. In this talk, we discuss how high-level compiler frameworks can become enablers for top-down design and for the exploration of the vast parameter space of these architectures. We report on our current efforts to model and compile for non Von-Neumann computing accelerators, with abstractions and optimisations integrated in our MLIR compiler framework. Concretely, we present optimizing flows tailored for the UPMEM system, for cross-bars, content-addressable memories (CAMs), and bulk-wise logic operations. We argue that such integrated automation is key to navigating the increasingly heterogeneous landscape of emerging accelerators and bringing their benefits to a broader range of applications.
+  bio: | 
+    Jeronimo Castrillon is a professor in the Department of Computer Science at the TU Dresden, where he is also affiliated with the Center for Advancing Electronics Dresden (CfAED), the Center for Scalable Data Analytics and Artificial Intelligence Dresden/Leipzig (ScaDS.AI), and the Barkhausen Institut. He is the head of the Chair for Compiler Construction, with research focus on programming and design methodologies as well as computer architectures for complex emerging computing systems. He received a degree in Electronic Engineering from the Pontificia Bolivariana University in Colombia in 2004, his masters degree from the University of Lugano in Switzerland in 2006 and his Ph.D. degree (Dr.-Ing.) with honors from the RWTH Aachen University in Germany in 2013. In 2014, Prof. Castrillon co-founded Silexica GmbH/Inc, a company that provided programming tools for heterogenous architectures, now with Xilinx/AMD. In 2023, he co-founded Xronos, a company that develops tools and services for safe cyber-physical systems. Prof. Castrillon has more than 180 international publications, is Senior Member IEEE,  and Senior Member ACM. In 2025 he received a Consolidator Grant from the European Research Council (ERC). 
 
 - name: Christina Giannoula
   affiliation: Max Planck Institute for Software Systems (MPI-SWS)
