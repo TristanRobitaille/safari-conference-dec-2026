@@ -58,7 +58,8 @@
     Generative AI models, such as LLMs, diffusion models, and neural rendering models, and physical AI models, such as robotics transformers, point cloud networks, and RL-based control models, power a wide range of applications, from natural language understanding and content generation to autonomous navigation and robotic perception. However, current AI systems and engines treat these models as collections of generic computational kernels, largely overlooking the rich semantic and contextual characteristics these models capture from the real world. Physical AI models in particular reason over structured 3D spatial representations, operate under real-world constraints, and process sensor data whose structure and distribution are shaped by the environment and application context. Existing AI kernels largely ignore such application characteristics, leaving significant performance potential unrealized.
 
     In this talk, I make the case that AI kernels must be both hardware-aware and application-aware, designed to exploit not only the memory hierarchy of modern hardware, but also the characteristics of the applications they serve. I will present Minuet and Spira, two kernels for 3D object detection, a critical perception task in autonomous vehicles and robotics. Minuet and Spira explicitly exploit data and application characteristics and are co-designed with the underlying GPU execution model, delivering significant performance improvements for physical AI workloads. I conclude by identifying the missing steps in the AI software stack required to accelerate physical AI models.
-    Bio: [https://cgiannoula.github.io](https://cgiannoula.github.io)
+  bio: | 
+    Speaker Bio: [https://cgiannoula.github.io](https://cgiannoula.github.io)
    
 - name: Juan Gómez Luna
   affiliation: NVIDIA
