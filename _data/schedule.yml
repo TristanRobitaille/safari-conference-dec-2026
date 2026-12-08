@@ -48,9 +48,9 @@
     - time: "15:25"
       speaker: Juan Gómez Luna
     - time: "15:50"
-      speaker: Nastaran Hajinazar
-    - time: "16:15"
       speaker: Gagandeep Singh
+    - time: "16:15"
+      speaker: 
       end: "16:40"
 
 - day: Day 2
