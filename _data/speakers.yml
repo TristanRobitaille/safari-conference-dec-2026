@@ -216,6 +216,10 @@
   website: https://www.bsc.es/unsal-uder-osman-sabri
   photo: osman-unsal.jpg
   title: "Sample of Memory Research at BSC CAPP Group"
+  bio: |
+    Osman Sabri Unsal Uder leads the Computer Architecture for Parallel Paradigms research group at BSC. He received his B.S. M.S. and PhD degrees in Computer Engineering from Istanbul Technical University, Brown University and University of Massachusetts, Amherst. His main research interests are in microarchitcture, fault-tolerance, and energy-efficient computing. He has 12 patents, 250 conference journal and workshop papers, and  has lead 5 European research projects. Currently, he is coordinator of the DARE chiplet project.
+  abstract: |
+    Our research group, BSC Computer Architecture for Parallel Paradigms a.k.a. "CAPP" has a long history of collaboration with the SAFARI group. To honor SAFARI group´s focus, I will concentrate on our recent memory architecture research in this talk. To celebrate our long history of collaboration, I will do a quick time travel to the starting points of the joint research. Then, the main body of the talk will be about recent CAPP group research into scratchpads, in-memory computation and circuit/architecture level memory design.  
 
 - name: Lois Orosa
   affiliation: Galicia Supercomputing Center
