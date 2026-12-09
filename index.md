@@ -84,7 +84,24 @@ We are adding talk details as speakers send them, so check back for more.
 <div class="livestream-section">
   <h3>🔴 Can't attend in person? Join us live!</h3>
   <p>The talks will be livestreamed on YouTube, and recordings will be available afterwards.</p>
-  <p>The livestream link will be posted here before the conference.</p>
+
+  <h4>Day 1 · Monday, December 14</h4>
+  <iframe
+    src="https://www.youtube.com/embed/N0GVf0iOVSY"
+    title="2nd SAFARI Conference 2026 livestream, Day 1"
+    style="width: 100%; aspect-ratio: 16 / 9; border: 0;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen></iframe>
+  <p>Watch Day 1 on YouTube: <a href="https://www.youtube.com/live/N0GVf0iOVSY" target="_blank">https://www.youtube.com/live/N0GVf0iOVSY</a></p>
+
+  <h4>Day 2 · Tuesday, December 15</h4>
+  <iframe
+    src="https://www.youtube.com/embed/bavYMMVFkEs"
+    title="2nd SAFARI Conference 2026 livestream, Day 2"
+    style="width: 100%; aspect-ratio: 16 / 9; border: 0;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen></iframe>
+  <p>Watch Day 2 on YouTube: <a href="https://www.youtube.com/live/bavYMMVFkEs" target="_blank">https://www.youtube.com/live/bavYMMVFkEs</a></p>
 </div>
 
 ---
