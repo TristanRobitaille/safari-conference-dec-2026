@@ -183,6 +183,7 @@
 # TODO: add affiliation and website.
 - name: Gagandeep Singh
   photo: gagandeep-singh.jpg
+  affiliation: AMD
   coming_soon: true
 
 # Keynote speaker (planning sheet: "KEYNOTE talk").
