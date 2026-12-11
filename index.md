@@ -34,7 +34,8 @@ layout: default
 
 The SAFARI Conference is a two-day workshop where former and current SAFARI researchers, as well as invited guests, will share their cutting-edge research in critical domains, including but not limited to <span class="emph-nobreak">memory robustness</span>, <span class="emph-nobreak">processing-in-memory</span> and <span class="emph-nobreak">storage systems</span>, their intersection with <span class="emph-nobreak">AI applications and accelerators</span>, as well as <span class="emph-nobreak">health analytics</span>. This year, we also welcome speakers from industry, including IBM, Meta, NVIDIA, AMD, Huawei Research Zurich, Google and more!
 
-The workshop is held in person at ETH Zürich and livestreamed online. Join us in person or online to learn, share, and contribute to shaping the future of computer architecture, data-centric systems, and specialized architectures for AI and health analytics.
+The workshop is held in person at ETH Zürich and livestreamed online. Join us in person* or online to learn, share, and contribute to shaping the future of computer architecture, data-centric systems, and specialized architectures for AI and health analytics.
+*We have limited seating, but please feel free to show up and see if we have space! If not you can still join online. 
 
 <div class="key-dates-section">
   <div class="key-date-row">
