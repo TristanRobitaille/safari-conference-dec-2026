@@ -41,14 +41,14 @@
     - time: "14:05"
       speaker: Haiyu Mao
     - time: "14:30"
+      speaker: Gagandeep Singh
+    - time: "14:55"
       type: break
       label: Coffee break
-    - time: "15:00"
-      speaker: Bertil Schmidt
     - time: "15:25"
       speaker: Juan Gómez Luna
     - time: "15:50"
-      speaker: Gagandeep Singh
+      speaker: Bertil Schmidt
       end: "16:15"
 
 - day: Day 2
