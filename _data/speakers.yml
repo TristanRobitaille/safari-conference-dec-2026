@@ -188,7 +188,7 @@
 - name: Gagandeep Singh
   photo: gagandeep-singh.jpg
   affiliation: AMD
-  coming_soon: true
+  title: "From DNA to Proteins: Accelerating the Next Frontier of Biological Discovery"
 
 # Keynote speaker (planning sheet: "KEYNOTE talk").
 - name: Per Stenström
