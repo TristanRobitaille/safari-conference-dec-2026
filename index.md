@@ -49,7 +49,7 @@ The workshop is held in person at ETH Zürich and livestreamed online. Join us i
   </div>
 </div>
 
-Missed the first edition? See the <a href="https://events.safari.ethz.ch/SafariConference25/" target="_blank">1st SAFARI Conference (2025)</a> for its talks, slides, and recordings.
+Missed the first edition? See the <a href="https://events.safari.ethz.ch/SafariConference25/" target="_blank">1st SAFARI Conference (2025)</a> for talks, slides, and recordings.
 
 ---
 
