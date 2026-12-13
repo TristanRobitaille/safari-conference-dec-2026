@@ -70,8 +70,6 @@ We are adding talk details as speakers send them, so check back for more.
 {% endfor %}
 </div>
 
-#<p class="speakers-more">More speakers will be announced soon.</p>
-
 ---
 
 ## Agenda {#agenda}
