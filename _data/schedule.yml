@@ -1,9 +1,9 @@
 # Agenda shown in the "Agenda" section of index.md (markup: _includes/agenda.html).
 #
 # DRAFT (30 Nov 2026), from the SAFARI-Conference26-Agenda Google Doc. 25-minute talk
-# slots; the keynote gets 1 hour. Day 1 runs 10:30-16:40, Day 2 runs 09:00-16:10.
+# slots; the keynote gets 1 hour. Day 1 runs 11:30-16:25, Day 2 runs 09:00-16:10.
 # Constraints: Bertil on Mon afternoon; Lenny before 15:00 on Tue; Alexandra 13:00-16:00;
-# Pramod must leave by Mon early afternoon (so before lunch); Lenny free all Mon;
+# Pramod and Gagandeep cancelled (sick); Lenny free all Mon;
 # Ataberk not available Mon 12:00-15:00; Christina arrives Mon evening (talk on Tue);
 # Jawad on Tue afternoon.
 #
@@ -20,36 +20,33 @@
   date: Monday, December 14
   room: HG F 26.1
   items:
-    - time: "10:30"
+    - time: "11:30"
       type: event
       label: Welcome and opening remarks
-    - time: "10:40"
+    - time: "11:40"
       type: keynote
       speaker: Per Stenström
-    - time: "11:40"
-      type: break
-      label: Break
-    - time: "11:50"
-      speaker: Nika Mansouri Ghiasi
-    - time: "12:15"
-      speaker: Pramod Bhatotia
     - time: "12:40"
       type: break
+      label: Break
+    - time: "12:50"
+      speaker: Nika Mansouri Ghiasi
+    - time: "13:15"
+      type: break
       label: Lunch
-    - time: "13:40"
+    - time: "14:15"
       speaker: Irem Boybat
-    - time: "14:05"
+    - time: "14:40"
       speaker: Haiyu Mao
-    - time: "14:30"
-      speaker: Gagandeep Singh
-    - time: "14:55"
+    - time: "15:05"
       type: break
       label: Coffee break
-    - time: "15:25"
+    - time: "15:35"
       speaker: Juan Gómez Luna
-    - time: "15:50"
+    - time: "16:00"
       speaker: Bertil Schmidt
-      end: "16:15"
+      end: "16:25"
+
 
 - day: Day 2
   date: Tuesday, December 15

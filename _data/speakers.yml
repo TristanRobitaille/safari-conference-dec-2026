@@ -27,15 +27,15 @@
   photo: rahul-bera.jpg
   title: "Designing Next-Generation Microarchitecture: using AI, for AI"
 
-- name: Pramod Bhatotia
-  affiliation: Technical University of Munich
-  website: https://dse.in.tum.de/bhatotia/
-  photo: pramod-bhatotia.jpg
-  title: "Coherent & Composable HW/SW Abstractions for Heterogeneous Disaggregated Computing"
-  abstract: |
-    Data centers increasingly combine CPUs, GPUs and other accelerators around memory that is pooled through coherent interconnects such as CXL. But each device has its own coherence protocol and memory model, and CXL does not reconcile them, so sharing memory gives software no clear guarantees. This talk presents abstractions that make such hardware work together correctly. In hardware, these are automatically synthesized and formally verified CXL coherence bridges. On top of them come CPU–GPU and cross-rack shared memory, and explicit sharing contracts for software.
-  bio: |
-    Pramod Bhatotia is a Full Professor at the Technical University of Munich (TUM), where he leads the Systems Research Group: https://dse.in.tum.de/
+#- name: Pramod Bhatotia
+#  affiliation: Technical University of Munich
+#  website: https://dse.in.tum.de/bhatotia/
+#  photo: pramod-bhatotia.jpg
+#  title: "Coherent & Composable HW/SW Abstractions for Heterogeneous Disaggregated Computing"
+#  abstract: |
+#    Data centers increasingly combine CPUs, GPUs and other accelerators around memory that is pooled through coherent interconnects such as CXL. But each device has its own coherence protocol and memory model, and CXL does not reconcile them, so sharing memory gives software no clear guarantees. This talk presents abstractions that make such hardware work together correctly. In hardware, these are automatically synthesized and formally verified CXL coherence bridges. On top of them come CPU–GPU and cross-rack shared memory, and explicit sharing contracts for software.
+#  bio: |
+#    Pramod Bhatotia is a Full Professor at the Technical University of Munich (TUM), where he leads the Systems Research Group: https://dse.in.tum.de/
 
 - name: Irem Boybat
   affiliation: IBM Research Europe – Zurich
@@ -185,10 +185,10 @@
     Bertil Schmidt is a tenured Full Professor of High-Performance Computing (HPC) at Johannes Gutenberg University (JGU) Mainz and an Adjunct Professor at the Singapore Institute of Technology (SIT), having previously served on the faculty at Nanyang Technological University (NTU). His research group develops massively parallel algorithms and software tools for analyzing large-scale bioinformatics datasets across diverse platforms, including GPUs, FPGAs, and leadership-class supercomputers. Recognized for his pioneering work in GPU computing, he is a recipient of an inaugural CUDA Academic Partnership award, a CUDA Professor Partnership, three IEEE Best Paper Awards (IEEE ASAP 2009, IEEE ASAP 2015, and IEEE HiPC 2020), and ongoing industry support from NVIDIA and AMD. Through an active collaboration with Shandong University, his team has created parallel life science methods capable of scaling across tens of thousands of nodes on top-ranked supercomputers, including the #1-ranked LineShine system. In addition to authoring the upper-level textbook *Parallel Programming: Concepts and Practice*, he serves as an Associate Editor for both the Journal of Parallel and Distributed Computing (JPDC) and the Journal of Computational Science (JoCS).
 
 # TODO: add affiliation and website.
-- name: Gagandeep Singh
-  photo: gagandeep-singh.jpg
-  affiliation: AMD
-  title: "From DNA to Proteins: Accelerating the Next Frontier of Biological Discovery"
+#- name: Gagandeep Singh
+#  photo: gagandeep-singh.jpg
+#  affiliation: AMD
+#  title: "From DNA to Proteins: Accelerating the Next Frontier of Biological Discovery"
 
 # Keynote speaker (planning sheet: "KEYNOTE talk").
 - name: Per Stenström
