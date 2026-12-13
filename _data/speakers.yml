@@ -128,6 +128,16 @@
   website: https://nikamgh.github.io
   photo: nika-mansouri-ghiasi.jpg
   title: "Fast, Efficient, and Low-Cost Computing Systems for Health and Life Sciences"
+  abstract: |
+    Recent biotechnological advances enable high-throughput, low-cost, and accurate generation of biological data. Analyzing this data provides critical insights for precision medicine, urgent clinical settings, early detection of communicable diseases, agriculture, and scientific discovery. However, conventional computing systems cannot keep up with the rate of data generation and face additional energy and cost constraints. As a result, these benefits are not yet broadly accessible across many patients, population-scale healthcare settings, and large geographic regions. My research aims to design fast, efficient, low-cost, secure, and privacy-preserving computing systems that overcome these challenges.
+
+    First, I will provide an overview of my research across the computing stack, spanning algorithms, algorithm-architecture co-designs based on characteristics of biological data, data-centric computing systems that process data where it resides, and architectures harnessing emerging technologies such as ultra-dense 3D integration.
+
+    Second, I will go deeper into storage-centric systems for genomics and metagenomics. Despite significant efforts to accelerate (meta)genomic analyses and compress (meta)genomic data, two major problems still hurt performance and efficiency: (i) the data movement bottleneck, caused by moving large amounts of low-reuse data out of storage, and (ii) the data preparation bottleneck, where compressed data must be decompressed and formatted before analysis. To address these problems, I will present GenStore, MegIS, and GRAINS, the first in-storage processing systems for genomics, metagenomics, and graph-based (meta)genomics, and SAGe, an algorithm-architecture co-design for highly compressed storage and high-performance access of (meta)genomic data. These systems significantly improve performance, energy efficiency, and cost-effectiveness, enabling (meta)genomic analysis at far greater scale and in a wider range of settings.
+
+    I will conclude by discussing future opportunities to extend these techniques to other critical problems, facilitate real-world adoption of storage-centric computing, and harness emerging technologies to enable capabilities out of reach today, in health, life sciences, AI/ML, and beyond.
+  bio: |
+    Nika Mansouri Ghiasi is a senior researcher in the SAFARI Research Group and a lecturer at ETH Zurich. She recently defended her PhD thesis in March 2026, advised by Prof. Onur Mutlu. Her research interests broadly span computer architecture, systems, and computational biology. She is especially excited about designing high-performance, energy-efficient, low-cost, secure, and privacy-preserving systems for (i) widespread adoption of data-intensive applications in healthcare and life sciences, and (ii) enabling new solutions that were out of reach before, both in these domains and in other critical domains, such as AI/ML. For more information, please see her website: https://nikamgh.github.io/.
 
 - name: Haiyu Mao
   affiliation: King's College London
