@@ -75,16 +75,16 @@
     - time: "13:25"
       speaker: Konstantinos Kanellopoulos
     - time: "13:50"
+      speaker: Lois Orosa
+    - time: "14:15"
       type: break
       label: Coffee break
-    - time: "14:20"
-      speaker: Jawad Haj-Yahya
     - time: "14:45"
-      speaker: Lana Josipović 
+      speaker: Jawad Haj-Yahya
     - time: "15:10"
-      speaker: Geraldo F. Oliveira
+      speaker: Lana Josipović
     - time: "15:35"
-      speaker: Lois Orosa
+      speaker: Geraldo F. Oliveira
     - time: "16:00"
       type: event
       label: Closing remarks
