@@ -168,11 +168,11 @@
   bio: |
     Geraldo F. Oliveira is a Senior Researcher at Huawei Research Zurich. He received his PhD in Computer Science from ETH Zurich in 2025, where he worked with Prof. Onur Mutlu in the SAFARI Research Group. His research focuses on memory-centric computer architectures, processing-in-memory, and memory systems for large language model inference, spanning near-DRAM compute, hybrid-bonded DRAM, and high-bandwidth flash. He received his MSc in Computer Science from the Federal University of Rio Grande do Sul (UFRGS) and his BSc in Computer Science from the Federal University of Viçosa (UFV), Brazil.
 
-- name: Alexandra Sandulescu
-  affiliation: Google
-  website: https://scholar.google.com/citations?user=Gyx0sUsAAAAJ
-  photo: alexandra-sandulescu.jpg
-  coming_soon: true
+#- name: Alexandra Sandulescu
+#  affiliation: Google
+#  website: https://scholar.google.com/citations?user=Gyx0sUsAAAAJ
+#  photo: alexandra-sandulescu.jpg
+#  coming_soon: true
 
 - name: Bertil Schmidt
   affiliation: Johannes Gutenberg University Mainz
