@@ -41,7 +41,13 @@
   affiliation: IBM Research Europe – Zurich
   website: https://research.ibm.com/people/irem-boybat-kara
   photo: irem-boybat.jpg
-  coming_soon: true
+  title: "In-Memory Computing for Efficient AI: From Edge Inference to Large-Scale Systems"
+  abstract: |
+    AI is placing rapidly growing demands on computing hardware, from compact edge devices to large-scale systems serving large language models. Across this range, moving data between memory and processing units dominates energy consumption and limits performance. In-memory computing (IMC) addresses this bottleneck by performing matrix-vector multiplications directly within memory arrays. Realizing its benefits for real workloads, however, requires more than efficient arrays: it calls for co-design across the full stack, from circuits and system architecture to the software that maps workloads onto the hardware.
+
+    This talk explores IMC-based AI inference across this stack and across deployment scenarios. For edge inference, we discuss heterogeneous architectures that integrate IMC with programmable digital accelerators, together with the mapping and scheduling needed to deploy modern neural networks efficiently, as well as domain-specific designs for edge applications. We then turn to large-scale systems, where scaling IMC into the third dimension offers a path toward the density needed to serve large language models efficiently. A recent prototype, which hybrid-bonds a 14 nm logic die onto a 3D NAND Flash wafer, demonstrates analog IMC with significantly higher weight density than earlier non-volatile IMC demonstrations. We conclude with the open challenges and opportunities in bringing IMC into heterogeneous AI systems.
+  bio: |
+    Dr. Irem Boybat is a Staff Research Scientist at IBM Research Europe, Zurich, Switzerland, and since 2026 an Adjunct Faculty Member at Sabancı University, Türkiye. She received her Ph.D. degree in Electrical Engineering from École Polytechnique Fédérale de Lausanne (EPFL), Switzerland, in 2020, her M.Sc. degree in Electrical Engineering from EPFL, Switzerland, in 2015, and her B.Sc. degree in Electronics Engineering from Sabancı University, Türkiye, in 2013. Her research focuses on in-memory computing-based architectures for AI acceleration in low-power edge and data center environments, as well as application-hardware co-design, model optimization, and deployment strategies. She has co-authored over 70 scientific papers in journals and conferences, received five best conference presentation/paper/poster awards, and holds eight granted patents. She was a co-recipient of the 2018 IBM Pat Goldberg Memorial Best Paper Award and the 2020 EPFL PhD Thesis Distinction in Electrical Engineering.
 
 # TODO: add website.
 - name: Jeronimo Castrillon
