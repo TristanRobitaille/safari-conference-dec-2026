@@ -70,6 +70,10 @@
   website: https://scholar.google.com/citations?user=UXlFLY0AAAAJ
   photo: juan-gomez-luna.jpg
   title: "Parallel Bidirectional A* Search for GPU-Accelerated Pathfinding"
+  abstract: |
+    A* search is a widely used point-to-point shortest path algorithm, but it is inherently sequential because it relies on a heap-based priority queue. Prior GPU implementations that use multiple or batched heaps are still limited by the latency of heap operations. We propose a parallel A* for GPUs that replaces heaps with a bucket-based priority queue, which allows fast parallel extraction and insertion. It also uses bidirectional search to run the forward and backward searches in parallel. It achieves a geometric mean speedup of 8.56× (up to 15.05×) over a CPU baseline and 11.91× (up to 43.33×) over the state-of-the-art GPU baseline.
+  bio: |
+    Juan Gómez Luna is a senior research scientist at NVIDIA since 2023. He received the BS and MS degrees in Telecommunication Engineering from the University of Sevilla, Spain, in 2001, and the PhD degree in Computer Science from the University of Córdoba, Spain, in 2012. Between 2005 and 2017, he was a faculty member of the University of Córdoba. Between 2017 and 2023, he worked as a senior researcher and lecturer at professor Onur Mutlu's SAFARI Research Group at ETH Zürich. His research interests focus on GPU and heterogeneous computing, networking, memory and storage systems.
 
 # TODO: confirm current affiliation/title (Rivos was acquired by Meta in 2025).
 - name: Jawad Haj-Yahya
