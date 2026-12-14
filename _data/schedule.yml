@@ -43,6 +43,10 @@
     - time: "16:00"
       speaker: Bertil Schmidt
       end: "16:25"
+    - time: "16:45"
+      type: event
+      label: SAFARI ETH Zurich lab tour
+      end: "17:30"
 
 
 - day: Day 2
