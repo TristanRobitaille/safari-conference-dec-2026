@@ -42,7 +42,9 @@
       speaker: Juan Gómez Luna
     - time: "16:00"
       speaker: Bertil Schmidt
-      end: "16:25"
+    - time: "16:25"
+      type: break
+      label: Break
     - time: "16:45"
       type: event
       label: SAFARI ETH Zurich lab tour
