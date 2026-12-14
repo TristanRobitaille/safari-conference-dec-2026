@@ -19,15 +19,21 @@
     <div class="speaker-talk-title title-tba">Title to be announced</div>
     {%- else %}
     <div class="speaker-talk-title">{{ speaker.title }}</div>
-    <div class="speaker-hint">Hover for abstract &amp; bio</div>
+    {%- if speaker.abstract or speaker.bio %}
+    <div class="speaker-hint">Hover for {% if speaker.abstract %}abstract{% if speaker.bio %} &amp; {% endif %}{% endif %}{% if speaker.bio %}bio{% endif %}</div>
     <div class="speaker-details">
       <div class="speaker-details-inner">
+        {%- if speaker.abstract %}
         <div class="speaker-abstract-label">Abstract</div>
         <div class="speaker-abstract">{{ speaker.abstract | markdownify }}</div>
+        {%- endif %}
+        {%- if speaker.bio %}
         <div class="speaker-bio-label">Bio</div>
         <div class="speaker-bio">{{ speaker.bio | markdownify }}</div>
+        {%- endif %}
       </div>
     </div>
+    {%- endif %}
     {%- endif %}
   </div>
 </div>
