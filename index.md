@@ -115,6 +115,8 @@ We are adding talk details as speakers send them, so check back for more.
     <p><strong>Day 1</strong> (Monday, December 14): room <strong>HG F 26.1</strong></p>
     <p><strong>Day 2</strong> (Tuesday, December 15): room <strong>HG F 26.3</strong></p>
     <p>Both rooms are on floor F of the ETH Zürich Main Building, in the city centre.</p>
+    <p>Enter through the main doors of the HG (floor E) and take the first set of stairs on your right, just past the information desk.</p>
+    <p><a href="{{ '/assets/files/HG-floor-plan-E-F.pdf' | relative_url }}" target="_blank" rel="noopener"><strong>Floor plan (PDF)</strong></a>: the way from the main entrance on floor E to the conference rooms on floor F.</p>
   </div>
   <div class="event-map">
     <iframe src="https://www.google.com/maps?q=ETH%20Z%C3%BCrich%20Hauptgeb%C3%A4ude%2C%20R%C3%A4mistrasse%20101%2C%208092%20Z%C3%BCrich&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
