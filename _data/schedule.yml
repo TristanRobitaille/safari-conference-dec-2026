@@ -74,9 +74,9 @@
       type: break
       label: Lunch
     - time: "13:00"
-      speaker: Rahul Bera
-    - time: "13:25"
       speaker: Konstantinos Kanellopoulos
+    - time: "13:25"
+      speaker: Rahul Bera
     - time: "13:50"
       speaker: Lois Orosa
     - time: "14:15"
